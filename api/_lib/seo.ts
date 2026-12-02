@@ -6,6 +6,7 @@
 
 import { adsAllowed } from '../../src/lib/adsPolicy.ts';
 import { splitSummary, summaryItems } from '../../src/utils/contestSummary.ts';
+import { contestTips } from '../../src/utils/contestTips.ts';
 import { legalDoc, LEGAL_PATH, type LegalKind } from '../../src/content/legal.ts';
 import { GUIDES, GUIDES_PATH, guidePath, findGuide, guideText } from '../../src/content/guides.ts';
 import { prepFolderSlugsFor } from '../../src/utils/prepMatch.ts';
@@ -436,11 +437,28 @@ const STAGE_DOCS: Record<string, Record<Lang, string>> = {
 
 // Fiche établie depuis la seule page emploi-public, en attente de son arrêté : pas indexée.
 const PAGE_ONLY = /fiche établie depuis la page emploi-public|Voir l'arrêté \(fiche établie/i;
+
+// Qualité de l'index (refus AdSense « contenu de faible valeur » du 02/12/2026) : Google ne
+// voit que des pages utiles. Une fiche concours est indexée tant que le concours est ouvert et
+// pendant 30 jours après sa date limite (convocations, résultats) ; ensuite, et pour une fiche
+// « page seule » ou un concours annulé : noindex et hors sitemap. La fiche reste visible.
+export const CLOSED_INDEX_DAYS = 30;
+function shiftDays(day: string, n: number): string {
+  const d = new Date(`${day}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+export function contestIndexable(c: Pick<ContestRow, 'status' | 'deadline_date' | 'summary_fr' | 'summary_ar'>, today: string): boolean {
+  if (PAGE_ONLY.test(`${c.summary_fr || ''} ${c.summary_ar || ''}`)) return false;
+  if (c.status === 'annule') return false;
+  if (!c.deadline_date) return c.status === 'publie' || c.status === 'mis_a_jour';
+  return c.deadline_date >= shiftDays(today, -CLOSED_INDEX_DAYS);
+}
 const ORAL_FOLDER_SLUG = 'concours-reussir-oral';
 
 // Contenu propre à la fiche, construit uniquement à partir de l'arrêté (résumé en base) :
 // rubriques lisibles, calendrier, préparation conseillée et questions fréquentes.
-function contestGuide(c: ContestRow, lang: Lang, prepFolders: FolderRow[], short: string): { html: string; faq: { q: string; a: string }[] } {
+function contestGuide(c: ContestRow, lang: Lang, prepFolders: FolderRow[], short: string, today = todayMorocco()): { html: string; faq: { q: string; a: string }[] } {
   const fr = lang === 'fr';
   const sum = splitSummary(c.summary_fr || '');
   const part = (k: string) => sum.parts.find((x) => x.key === k)?.body || '';
@@ -474,6 +492,12 @@ function contestGuide(c: ContestRow, lang: Lang, prepFolders: FolderRow[], short
   if (/qcm|choix multiples/.test(ep)) prep.push(`<li>${esc(fr ? 'L’écrit est un QCM : entraînez-vous avec les QCM corrigés des dossiers ci-dessus.' : 'الاختبار الكتابي على شكل أسئلة متعددة الاختيارات: تدرب بالأسئلة المصححة في الملفات أعلاه.')}</li>`);
   const name = short.replace(/^Concours\s+/i, '');
   if (prep.length) html += H(`Comment se préparer : ${name}`, `كيف تستعد لهذه المباراة`) + `<ul>${prep.join('')}</ul>`;
+  // Conseils KounKour pour CE concours (src/utils/contestTips.ts, identiques dans l'application).
+  const tips = contestTips({ summaryFr: c.summary_fr || '', deadlineISO: c.deadline_date, today, hasDiploma: !!c.diploma_fr, cancelled: c.status === 'annule' }, lang);
+  if (tips.length >= 2) {
+    const gl = GUIDES.slice(0, 4).map((g) => `<li>${link(guidePath(g.slug), fr ? g.title : g.ar.title, lang)}</li>`).join('');
+    html += H('Les conseils KounKour pour ce concours', 'نصائح كونكور لهذه المباراة') + `<ul>${tips.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` + (gl ? `<p>${esc(fr ? 'Pour aller plus loin, nos guides :' : 'للمزيد، دلائلنا:')}</p><ul>${gl}</ul>` : '');
+  }
   // Questions fréquentes : réponses tirées de la fiche, jamais inventées.
   const faq: { q: string; a: string }[] = [];
   if (c.deadline_date) faq.push({ q: fr ? 'Quelle est la date limite de dépôt des candidatures ?' : 'ما هو آخر أجل لإيداع الترشيحات؟', a: `${fmtDate(c.deadline_date, lang)}.` });
@@ -533,7 +557,7 @@ export function renderContest(lang: Lang, c: ContestRow, related: ContestRow[], 
     description = truncate(stageLine + bits.filter(Boolean).join(' '), 158);
   }
 
-  const guide = contestGuide(c, lang, prepFolders, short);
+  const guide = contestGuide(c, lang, prepFolders, short, today);
   const pageOnly = PAGE_ONLY.test(`${c.summary_fr || ''} ${c.summary_ar || ''}`);
 
   const officialLinks = [
@@ -609,8 +633,8 @@ export function renderContest(lang: Lang, c: ContestRow, related: ContestRow[], 
     title: `${truncate(pageTitle, 62)} | KounKour`,
     description,
     path: `/concours/${encodeURIComponent(c.slug)}`,
-    // Fiche « page seule » (pas encore lue dans son arrêté) : visible, mais pas indexée.
-    indexable: !pageOnly,
+    // Fiche « page seule », concours annulé ou clôturé depuis plus de 30 jours : visible, pas indexée.
+    indexable: !pageOnly && contestIndexable(c, today),
     noAds: st === 'closed' || st === 'cancelled' || st === 'results',
     ogType: 'article',
     jsonLd,
@@ -625,6 +649,11 @@ const qCount = (s: QcmSetRow) => s.qcm_questions?.length ?? 0;
 const isSujet = (s: QcmSetRow) => s.kind === 'sujet' || (s.kind === 'entrainement' && qCount(s) === 0 && !!s.statement?.trim());
 // Contenu publiable : un QCM avec questions, ou un sujet écrit transcrit.
 export const hasContent = (s: QcmSetRow) => qCount(s) > 0 || (isSujet(s) && !!s.statement?.trim());
+// Dossier indexé : au moins deux supports utiles, ou une annale / un sujet réel.
+export const folderIndexable = (sets: QcmSetRow[]) => {
+  const ok = sets.filter(hasContent);
+  return ok.length >= 2 || ok.some((x) => x.kind !== 'entrainement');
+};
 // Titre d'un sujet corrigé : le nom est raccourci pour que « sujet et corrigé » reste toujours visible.
 const withCorrige = (name: string, lang: Lang) => {
   const base = name.replace(/ : sujet complet$/, '');
@@ -717,8 +746,9 @@ export function renderFolder(lang: Lang, f: FolderRow, sets: QcmSetRow[], base: 
     )} | KounKour`,
     description: desc || truncate(h1, 158),
     path: `/preparation/${encodeURIComponent(f.slug)}`,
-    // Un dossier sans annale réelle n'a pas de contenu utile : non indexé (§15).
-    indexable: sets.length > 0,
+    // Un dossier qui ne regroupe qu'un seul QCM d'entraînement n'apporte rien de plus que ce QCM
+    // (refus AdSense « faible valeur », 02/12/2026) : non indexé, le QCM lui-même reste indexé.
+    indexable: isPsyFolder(f.slug) ? sets.length > 0 : folderIndexable(sets),
     jsonLd: [breadcrumbLd(base, lang, [{ href: '/', text: t.home }, { href: '/preparation', text: t.prep }, { href: `/preparation/${encodeURIComponent(f.slug)}`, text: name }])],
     image: f.cover_image || null,
     body,
@@ -1177,8 +1207,8 @@ export function renderRobots(base: string): string {
 
 export function renderSitemap(base: string, contests: ContestRow[], folders: FolderRow[], sets: QcmSetRow[], today = todayMorocco()): string {
   const urls: { loc: string; lastmod?: string }[] = [{ loc: '/' }, { loc: '/concours' }, { loc: '/preparation' }, { loc: '/communaute' }, { loc: LEGAL_PATH.privacy }, { loc: LEGAL_PATH.terms }, { loc: LEGAL_PATH.about }, { loc: LEGAL_PATH.contact }, { loc: GUIDES_PATH }, ...GUIDES.map((g) => ({ loc: guidePath(g.slug), lastmod: g.updatedAt }))];
-  for (const c of contests) urls.push({ loc: `/concours/${encodeURIComponent(c.slug)}`, lastmod: (c.updated_at || '').slice(0, 10) || undefined });
-  for (const f of folders) if (sets.some((s) => s.folder_slug === f.slug)) urls.push({ loc: `/preparation/${encodeURIComponent(f.slug)}` });
+  for (const c of contests) if (contestIndexable(c, today)) urls.push({ loc: `/concours/${encodeURIComponent(c.slug)}`, lastmod: (c.updated_at || '').slice(0, 10) || undefined });
+  for (const f of folders) if ((isPsyFolder(f.slug) ? sets.some((s) => s.folder_slug === f.slug) : folderIndexable(sets.filter((s) => s.folder_slug === f.slug)))) urls.push({ loc: `/preparation/${encodeURIComponent(f.slug)}` });
   // Pas de lastmod pour les QCM : aucune date de modification fiable n'est stockée.
   for (const s of sets) if (hasContent(s)) urls.push({ loc: `/preparation/qcm/${encodeURIComponent(s.slug)}` });
   urls.push({ loc: PSYCHO_INDEX_PATH }, ...PSYCHO_RECRUITERS.map((r) => ({ loc: psychoPath(r.slug) })));

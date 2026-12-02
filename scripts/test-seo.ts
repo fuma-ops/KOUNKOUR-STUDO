@@ -189,7 +189,16 @@ check('psy : famille inconnue → 404', renderPsyTrain('inconnu', BASE) === null
 check('psy : page d’accueil des tests liée aux 6 familles', ['matrices-de-raven', 'dominos', 'cubes-aptitude-spatiale', 'logique-mecanique', 'test-de-barrage', 'suites-numeriques'].every((x) => renderPsyTrain(null, BASE)!.body.includes(`/tests-psychotechniques/en-ligne/${x}"`)));
 
 // Sitemap et robots
-const sm = renderSitemap(BASE, [contest({})], [{ slug: 'f1', title_fr: 'F', title_ar: null, organization: null, description_fr: null, description_ar: null }], [set]);
+const sm = renderSitemap(BASE, [contest({})], [{ slug: 'f1', title_fr: 'F', title_ar: null, organization: null, description_fr: null, description_ar: null }], [set], TODAY);
+// Qualité de l'index (refus AdSense « faible valeur », 02/12/2026)
+const smOld = renderSitemap(BASE, [contest({ slug: 'tres-vieux', deadline_date: '2026-08-01' }), contest({ slug: 'page-seule', summary_fr: 'Fiche établie depuis la page emploi-public.' })], [], [], TODAY);
+check('sitemap : concours clôturé depuis plus de 30 jours exclu', !smOld.includes('/concours/tres-vieux<'));
+check('sitemap : fiche « page seule » exclue', !smOld.includes('/concours/page-seule<'));
+check('fiche clôturée depuis plus de 30 jours : noindex', !renderContest('fr', contest({ deadline_date: '2026-08-01' }), [], BASE, TODAY).indexable);
+const tipsPage = renderContest('fr', contest({ summary_fr: 'Diplôme : Licence en droit. Candidature : dépôt en ligne sur le site de l’administration.' }), [], BASE, TODAY);
+check('fiche ouverte : conseils KounKour (jours restants, dépôt en ligne, diplôme)', tipsPage.body.includes('Les conseils KounKour pour ce concours') && tipsPage.body.includes('Il reste 16 jours') && tipsPage.body.includes('Dépôt en ligne'));
+check('fiche clôturée : pas de conseils de candidature', !renderContest('fr', contest({ deadline_date: '2026-09-20', summary_fr: 'Candidature : dépôt en ligne.' }), [], BASE, TODAY).body.includes('conseils KounKour'));
+check('fiche clôturée depuis moins de 30 jours : indexée', renderContest('fr', contest({ deadline_date: '2026-09-20' }), [], BASE, TODAY).indexable);
 check('sitemap : fiche + lastmod honnête', sm.includes(`<loc>${BASE}/concours/ingenieur-etat-abc</loc><lastmod>2026-10-01</lastmod>`));
 check('sitemap : QCM sans lastmod inventé', sm.includes(`<loc>${BASE}/preparation/qcm/annales-x-2022</loc></url>`));
 check('sitemap : pages psycho', sm.includes(`${BASE}/tests-psychotechniques</loc>`) && sm.includes(`${BASE}/tests-psychotechniques/protection-civile</loc>`));

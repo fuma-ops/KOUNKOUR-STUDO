@@ -13,6 +13,7 @@ import {
 import { PdfViewerModal } from './PdfViewerModal';
 import { ContestComments } from './ContestComments';
 import { ContestPrepLinks } from './ContestPrepLinks';
+import { ContestTips } from './ContestTips';
 import { ContestStageTracker } from './ContestStageTracker';
 import { ContestAlertButton } from './AlertMe';
 import { SimilarContests } from './SimilarContests';
@@ -798,6 +799,9 @@ export const ContestDetailModal: React.FC<ContestDetailModalProps> = ({
                 </div>
               </div>
             )}
+
+            {/* Conseils KounKour propres à ce concours (même contenu que la page serveur) */}
+            <ContestTips contest={contest} language={language} />
 
             {/* Se préparer : annales et corrigés du même métier */}
             <ContestPrepLinks
