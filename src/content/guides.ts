@@ -1150,6 +1150,593 @@ export const GUIDES: Guide[] = [
       ]
     }
   },
+  {
+    "slug": "questions-oral-jury-concours-maroc",
+    "title": "L'oral d'un concours public : 25 questions fréquentes du jury et comment y répondre",
+    "description": "Présentation, motivation, connaissance de l'administration, mises en situation, questions de spécialité et pièges : les questions qui reviennent à l'oral des concours au Maroc, avec la méthode pour bâtir des réponses solides.",
+    "updatedAt": "2026-12-02",
+    "sections": [
+      {
+        "title": "Ce que le jury cherche vraiment",
+        "paragraphs": [
+          "L'oral n'est pas un second écrit. En 15 à 30 minutes, le jury veut savoir si vous pourrez exercer les missions du poste : compréhension du métier, sens du service public, capacité à raisonner sous pression, comportement. Une bonne réponse est rarement la plus longue : c'est celle qui est claire, honnête et reliée au poste.",
+          "Préparez donc moins de « réponses par cœur » que des idées et des exemples personnels que vous pourrez adapter. Un jury repère vite un texte récité, et il pose alors une question de relance pour sortir du script."
+        ]
+      },
+      {
+        "title": "1. Se présenter et parler de son parcours",
+        "bullets": [
+          "« Présentez-vous. » Deux minutes : diplôme, expériences utiles au poste, une qualité illustrée par un fait, et pourquoi ce concours.",
+          "« Pourquoi avez-vous choisi cette formation ? » Reliez votre choix à un intérêt réel, puis au métier visé.",
+          "« Qu'avez-vous fait depuis votre diplôme ? » Valorisez stages, emplois, formations, bénévolat : tout ce qui montre que vous avez été actif.",
+          "« Quel est votre point faible ? » Un vrai point à améliorer, sans lien direct avec le cœur du poste, et ce que vous faites pour progresser.",
+          "« Citez une réussite dont vous êtes fier. » Situation, action, résultat, en une minute."
+        ]
+      },
+      {
+        "title": "2. La motivation pour le poste et le service public",
+        "bullets": [
+          "« Pourquoi voulez-vous travailler dans la fonction publique ? » Parlez de service rendu aux citoyens, de stabilité des missions et d'intérêt pour le métier, pas seulement de sécurité de l'emploi.",
+          "« Pourquoi cette administration ? » Montrez que vous connaissez ses missions et un projet récent.",
+          "« Si vous êtes admis à un autre concours, que ferez-vous ? » Restez honnête : vous avez candidaté à des postes proches de votre profil, et celui-ci vous intéresse pour des raisons précises.",
+          "« Accepteriez-vous une affectation loin de chez vous ? » Vérifiez avant l'oral les lieux d'affectation prévus par l'arrêté, et répondez en cohérence.",
+          "« Où vous voyez-vous dans cinq ans ? » Dans le même service, plus compétent, éventuellement avec des responsabilités, grâce à la formation et à l'avancement."
+        ]
+      },
+      {
+        "title": "3. Connaître l'administration et son environnement",
+        "bullets": [
+          "« Quelles sont les missions de notre administration ? » Révisez son texte d'organisation, souvent cité dans le préambule de l'arrêté du concours.",
+          "« Citez un projet ou une réforme récente du secteur. » Lisez les actualités sur le site officiel les jours précédents.",
+          "« Quelles sont les obligations du fonctionnaire ? » Secret professionnel, discrétion, neutralité, probité, obéissance hiérarchique dans le cadre de la loi, assiduité.",
+          "« Que savez-vous de la régionalisation avancée ? » Les 12 régions et les trois lois organiques de 2015 sur les collectivités territoriales.",
+          "« Qu'est-ce que la simplification des procédures administratives ? » La loi n° 55-19 et ses principes : moins de pièces, délais connus, guichet et procédures en ligne."
+        ]
+      },
+      {
+        "title": "4. Les mises en situation",
+        "paragraphs": [
+          "Le jury décrit un cas pratique pour tester votre jugement : un usager mécontent, une erreur dans un dossier, un supérieur absent au moment d'une urgence, une demande irrégulière. Méthode : reformulez la situation, rappelez la règle ou le principe en jeu (légalité, égalité des usagers, hiérarchie), proposez une action concrète et graduée, puis dites comment vous rendriez compte."
+        ],
+        "bullets": [
+          "« Un usager vous propose de l'argent pour accélérer son dossier. » Refus clair, rappel de la loi, information de la hiérarchie.",
+          "« Vous constatez une erreur commise par un collègue. » La signaler avec tact, chercher la correction, informer le responsable si nécessaire.",
+          "« Votre chef vous demande une tâche contraire à la réglementation. » Exprimer respectueusement la difficulté et demander une instruction écrite ; ne pas exécuter un ordre manifestement illégal.",
+          "« Un usager devient agressif. » Rester calme, écouter, recentrer sur la solution, faire appel à un responsable si la situation dégénère.",
+          "« Deux tâches urgentes en même temps. » Prioriser selon l'échéance et l'impact, informer, demander un arbitrage si besoin."
+        ]
+      },
+      {
+        "title": "5. La spécialité et les questions pièges",
+        "bullets": [
+          "Questions techniques de base du métier : révisez les notions fondamentales de votre diplôme liées aux missions du poste.",
+          "« Vous ne connaissez pas la réponse. » Dites-le simplement, puis montrez comment vous la chercheriez : un jury préfère l'honnêteté à l'invention.",
+          "« Le jury vous contredit. » Gardez votre calme, réexpliquez votre raisonnement ; s'il a raison, reconnaissez-le.",
+          "Questions d'actualité : choisissez des sources officielles et évitez les opinions politiques tranchées.",
+          "« Avez-vous des questions ? » Préparez-en une sur les missions ou la formation à la prise de poste."
+        ]
+      },
+      {
+        "title": "Préparer son oral en une semaine",
+        "bullets": [
+          "Jour 1 : écrire sa présentation de deux minutes et la chronométrer.",
+          "Jours 2 et 3 : fiche sur l'administration (missions, organisation, projets) et sur le statut du fonctionnaire.",
+          "Jours 4 et 5 : réponses aux 25 questions, à voix haute, avec un proche qui joue le jury.",
+          "Jour 6 : une simulation complète de 20 minutes, avec questions surprises.",
+          "Jour 7 : repos, tenue prête, convocation et pièce d'identité vérifiées."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "/preparation/concours-reussir-oral",
+        "text": "Dossier : réussir l'oral (questions du jury, stress, CV)"
+      },
+      {
+        "href": "/guides/reussir-ecrit-oral-concours-maroc",
+        "text": "Guide : réussir l'écrit et l'oral"
+      },
+      {
+        "href": "/guides/culture-generale-concours-maroc-themes",
+        "text": "Guide : culture générale pour les concours"
+      }
+    ],
+    "ar": {
+      "title": "الشفوي في المباريات العمومية: 25 سؤالا متكررا من اللجنة وكيف تجيب عنها",
+      "description": "التقديم، الحافز، معرفة الإدارة، الوضعيات، أسئلة التخصص والأسئلة المحرجة: الأسئلة التي تتكرر في الشفوي وطريقة بناء أجوبة قوية.",
+      "sections": [
+        {
+          "title": "ماذا تبحث عنه اللجنة؟",
+          "paragraphs": [
+            "في 15 إلى 30 دقيقة تريد اللجنة أن تعرف هل تستطيع القيام بمهام المنصب: فهم المهنة، روح المرفق العمومي، التفكير تحت الضغط والسلوك. الجواب الجيد واضح وصادق ومرتبط بالمنصب، وليس نصا محفوظا."
+          ]
+        },
+        {
+          "title": "أسئلة التقديم والحافز",
+          "bullets": [
+            "قدّم نفسك: دقيقتان عن الشهادة والتجارب المفيدة وصفة مع مثال وسبب اختيار المباراة.",
+            "لماذا الوظيفة العمومية؟ تحدث عن خدمة المواطن والاهتمام بالمهنة، وليس فقط عن الاستقرار.",
+            "لماذا هذه الإدارة؟ أظهر معرفتك بمهامها ومشروع حديث لها.",
+            "هل تقبل التعيين بعيدا عن مدينتك؟ اطلع مسبقا على أماكن التعيين في القرار.",
+            "ما هي نقطة ضعفك؟ نقطة حقيقية لا تمس جوهر المنصب، مع ما تفعله لتحسينها."
+          ]
+        },
+        {
+          "title": "معرفة الإدارة والوضعيات",
+          "bullets": [
+            "مهام الإدارة: راجع النص المنظم لها، المذكور غالبا في ديباجة القرار.",
+            "واجبات الموظف: كتمان السر المهني، الحياد، النزاهة، احترام التسلسل الإداري في إطار القانون، المواظبة.",
+            "مرتفق يعرض عليك المال لتسريع ملفه: رفض واضح وتذكير بالقانون وإخبار الرئيس.",
+            "رئيسك يطلب منك عملا مخالفا للقانون: عبّر عن الإشكال باحترام واطلب تعليمات مكتوبة.",
+            "لا تعرف الجواب؟ قل ذلك بصراحة وبيّن كيف ستبحث عنه."
+          ]
+        },
+        {
+          "title": "التحضير في أسبوع",
+          "bullets": [
+            "اليوم 1: كتابة التقديم وضبط مدته.",
+            "اليومان 2 و3: بطاقة عن الإدارة وعن النظام الأساسي للموظف.",
+            "اليومان 4 و5: الإجابة بصوت مرتفع مع شخص يلعب دور اللجنة.",
+            "اليوم 6: محاكاة كاملة مدتها 20 دقيقة.",
+            "اليوم 7: راحة وتجهيز الوثائق."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/preparation/concours-reussir-oral",
+          "text": "ملف: النجاح في الشفوي"
+        },
+        {
+          "href": "/guides/reussir-ecrit-oral-concours-maroc",
+          "text": "دليل: كيف تنجح في الكتابي والشفوي"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dissertation-sujet-general-concours-maroc",
+    "title": "Réussir le sujet général (dissertation) d'un concours : méthode, plan et exemple",
+    "description": "Analyser le sujet, trouver la problématique, construire un plan en deux ou trois parties, rédiger l'introduction et la conclusion, gérer le temps : la méthode complète du sujet général, avec un exemple de plan commenté.",
+    "updatedAt": "2026-12-02",
+    "sections": [
+      {
+        "title": "Ce que l'on attend d'une copie",
+        "paragraphs": [
+          "Le sujet général (ou dissertation) évalue votre capacité à réfléchir de façon organisée sur une question d'intérêt public : administration, société, économie, développement. Le correcteur ne cherche pas une encyclopédie, mais une copie structurée, argumentée, illustrée d'exemples précis et écrite dans une langue correcte.",
+          "Une copie moyenne récite des connaissances ; une bonne copie répond à une question. Toute la méthode consiste donc à transformer le sujet en problème, puis à y répondre étape par étape."
+        ]
+      },
+      {
+        "title": "Étape 1 : analyser le sujet (10 minutes)",
+        "paragraphs": [
+          "Lisez le sujet deux fois et soulignez chaque mot clé. Définissez-les au brouillon : un même mot peut avoir plusieurs sens (par exemple « gouvernance », « proximité », « digitalisation »). Repérez la consigne : « analysez », « discutez », « dans quelle mesure… » n'appellent pas le même traitement.",
+          "Délimitez ensuite le sujet dans l'espace (le Maroc, le monde), dans le temps (depuis la Constitution de 2011, depuis la régionalisation de 2015…) et dans le champ (administration centrale, collectivités, entreprises publiques). Un sujet bien délimité évite le hors-sujet."
+        ]
+      },
+      {
+        "title": "Étape 2 : la problématique",
+        "paragraphs": [
+          "La problématique est la question centrale à laquelle votre copie va répondre. Elle naît d'une tension : un objectif et ses limites, un progrès et ses défis, une réforme et sa mise en œuvre. Formulez-la en une phrase interrogative simple.",
+          "Exemple de sujet : « La digitalisation de l'administration au service de l'usager ». Problématique possible : dans quelle mesure la transformation numérique améliore-t-elle réellement la relation entre l'administration et les citoyens, et à quelles conditions ?"
+        ]
+      },
+      {
+        "title": "Étape 3 : le plan",
+        "paragraphs": [
+          "Deux grandes parties, chacune divisée en deux sous-parties, suffisent dans la plupart des concours. Les plans classiques : constat puis perspectives ; avantages puis limites et solutions ; objectifs puis moyens. Chaque partie doit répondre à une partie de la problématique, pas seulement ranger des idées."
+        ],
+        "bullets": [
+          "I. Un levier réel de modernisation de la relation avec l'usager : A. Des procédures plus simples et plus rapides (services en ligne, réduction des pièces, principes de la loi n° 55-19) ; B. Plus de transparence et de traçabilité (suivi des demandes, accès à l'information).",
+          "II. Des conditions à réunir pour qu'elle profite à tous : A. Les limites (fracture numérique, inégal accès à Internet, besoin d'accompagnement) ; B. Les solutions (guichets d'accompagnement, formation des agents, sécurité et protection des données au sens de la loi n° 09-08)."
+        ]
+      },
+      {
+        "title": "Étape 4 : l'introduction et la conclusion",
+        "paragraphs": [
+          "L'introduction tient en un paragraphe : une accroche liée au sujet (un fait, un texte, un enjeu), la définition des termes, la problématique, puis l'annonce du plan. Rédigez-la au propre en dernier si vous manquez d'inspiration au début, mais placez-la bien en tête de copie.",
+          "La conclusion répond clairement à la problématique en deux ou trois phrases, puis ouvre sur une perspective plus large. N'y ajoutez pas d'argument nouveau."
+        ]
+      },
+      {
+        "title": "Étape 5 : rédiger et gérer le temps",
+        "bullets": [
+          "Pour une épreuve de 3 heures : 30 à 40 minutes de brouillon (analyse, problématique, plan détaillé), 2 heures de rédaction, 15 minutes de relecture.",
+          "Un paragraphe = une idée : une phrase d'annonce, une explication, un exemple précis, une phrase de transition.",
+          "Des exemples marocains datés et exacts valent mieux que des généralités ; n'inventez jamais un chiffre.",
+          "Soignez la présentation : sauter une ligne entre les parties, écriture lisible, pas de ratures massives.",
+          "Relisez l'orthographe, les accords et la ponctuation : la langue fait partie de la note."
+        ]
+      },
+      {
+        "title": "Les erreurs qui coûtent le plus cher",
+        "bullets": [
+          "Le hors-sujet, souvent dû à une mauvaise définition des termes.",
+          "Une copie sans plan apparent.",
+          "Le catalogue de connaissances sans réponse à la question.",
+          "Une conclusion absente faute de temps.",
+          "Les opinions politiques tranchées au lieu d'une analyse équilibrée."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "/guides/culture-generale-concours-maroc-themes",
+        "text": "Guide : culture générale pour les concours"
+      },
+      {
+        "href": "/guides/planning-revision-concours-4-semaines",
+        "text": "Guide : préparer un concours en 4 semaines"
+      },
+      {
+        "href": "/preparation",
+        "text": "Sujets et corrigés pour s'entraîner"
+      }
+    ],
+    "ar": {
+      "title": "النجاح في الموضوع العام (الإنشاء) في المباريات: الطريقة والتصميم ومثال",
+      "description": "تحليل الموضوع، الإشكالية، تصميم من جزأين أو ثلاثة، المقدمة والخاتمة، وتدبير الوقت، مع مثال لتصميم مشروح.",
+      "sections": [
+        {
+          "title": "ماذا ينتظر المصحح؟",
+          "paragraphs": [
+            "ورقة منظمة ومعللة ومدعمة بأمثلة دقيقة ولغة سليمة، تجيب عن سؤال وليس سردا للمعارف."
+          ]
+        },
+        {
+          "title": "الخطوات",
+          "bullets": [
+            "تحليل الموضوع (10 دقائق): قراءة مرتين، تحديد الكلمات المفتاحية وتعريفها، وتحديد الإطار المكاني والزمني.",
+            "الإشكالية: سؤال مركزي يولد من توتر بين هدف وحدوده، أو إصلاح وتنزيله.",
+            "التصميم: جزآن بفرعين لكل منهما، وكل جزء يجيب عن جانب من الإشكالية.",
+            "المقدمة: تمهيد، تعريف المفاهيم، الإشكالية، الإعلان عن التصميم. الخاتمة: جواب واضح وانفتاح.",
+            "لاختبار من 3 ساعات: 30 إلى 40 دقيقة للمسودة، ساعتان للتحرير، و15 دقيقة للمراجعة."
+          ]
+        },
+        {
+          "title": "مثال: رقمنة الإدارة في خدمة المرتفق",
+          "bullets": [
+            "الإشكالية: إلى أي حد يحسن التحول الرقمي العلاقة بين الإدارة والمواطن، وبأي شروط؟",
+            "الجزء الأول: رافعة حقيقية للتحديث (تبسيط المساطر وفق القانون 55.19، الشفافية وتتبع الطلبات).",
+            "الجزء الثاني: شروط استفادة الجميع (الفجوة الرقمية والمواكبة، تكوين الموظفين وحماية المعطيات وفق القانون 09.08)."
+          ]
+        },
+        {
+          "title": "أخطاء مكلفة",
+          "bullets": [
+            "الخروج عن الموضوع.",
+            "غياب التصميم.",
+            "سرد المعارف دون جواب.",
+            "غياب الخاتمة بسبب ضيق الوقت.",
+            "آراء سياسية حادة بدل التحليل المتوازن."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/guides/culture-generale-concours-maroc-themes",
+          "text": "دليل: الثقافة العامة للمباريات"
+        },
+        {
+          "href": "/preparation",
+          "text": "مواضيع وتصحيحات للتدرب"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "lettre-motivation-cv-concours-maroc",
+    "title": "Lettre de motivation et CV pour un concours public : modèles et conseils",
+    "description": "Quand l'administration les demande, à quoi ils servent pour la présélection et l'oral, le plan d'une lettre de motivation efficace et la structure d'un CV clair d'une page, avec les erreurs à éviter.",
+    "updatedAt": "2026-12-02",
+    "sections": [
+      {
+        "title": "Quand les demande-t-on ?",
+        "paragraphs": [
+          "Tous les concours ne demandent pas de lettre ni de CV : la liste des pièces de l'arrêté fait foi. On les rencontre surtout pour les établissements et entreprises publics, les postes de cadres et les recrutements avec présélection sur dossier. Même quand ils ne sont pas exigés, préparer un CV vous aide pour l'oral : le jury pose souvent des questions sur votre parcours.",
+          "Lorsqu'ils servent à la présélection, ces documents sont lus vite : en quelques dizaines de secondes, le lecteur doit voir que votre profil correspond au poste. La clarté compte plus que la longueur."
+        ]
+      },
+      {
+        "title": "Le plan d'une lettre de motivation efficace",
+        "paragraphs": [
+          "Une page, quatre paragraphes courts, adressée à l'autorité indiquée dans l'avis, avec la référence du concours."
+        ],
+        "bullets": [
+          "Paragraphe 1 : l'objet. Le poste, la référence du concours et la source de l'annonce.",
+          "Paragraphe 2 : vous. Votre diplôme exact (celui demandé par l'avis) et l'expérience ou les compétences les plus utiles au poste, avec un exemple concret.",
+          "Paragraphe 3 : eux. Ce qui vous attire dans les missions de cette administration ; citez une mission ou un projet réel tiré de son site officiel.",
+          "Paragraphe 4 : la conclusion. Votre disponibilité pour les épreuves et une formule de politesse sobre."
+        ]
+      },
+      {
+        "title": "Le CV : une page, lisible, vérifiable",
+        "bullets": [
+          "En-tête : nom, téléphone, e-mail professionnel, ville. Pas besoin de photo sauf si l'avis la demande.",
+          "Formation : du plus récent au plus ancien, avec l'intitulé exact du diplôme, l'établissement, l'année et la mention.",
+          "Expérience : stages et emplois avec dates, structure et deux ou trois réalisations concrètes chacun.",
+          "Compétences : langues (niveau honnête), informatique (logiciels précis), compétences techniques du métier.",
+          "Activités : bénévolat ou associations si elles montrent un engagement utile au service public.",
+          "Tout doit être vérifiable : n'ajoutez aucune information que vous ne pourriez pas justifier par un document."
+        ]
+      },
+      {
+        "title": "Adapter à chaque concours",
+        "paragraphs": [
+          "Ne réutilisez pas la même lettre partout. Reprenez les mots de l'avis (intitulé du poste, spécialité, missions) et mettez en avant les expériences qui s'en rapprochent le plus. Pour un poste technique, détaillez les outils et réalisations ; pour un poste administratif, la rédaction, l'organisation et le contact avec le public."
+        ]
+      },
+      {
+        "title": "Les erreurs à éviter",
+        "bullets": [
+          "Fautes d'orthographe ou nom de l'administration mal écrit.",
+          "Lettre générique sans référence au poste.",
+          "CV de plusieurs pages ou trop chargé.",
+          "Intitulé de diplôme différent de celui des pièces justificatives.",
+          "Fichier mal nommé ou illisible en dépôt en ligne : préférez un PDF nommé « Nom_Prenom_CV.pdf »."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "/guides/dossier-candidature-concours-maroc",
+        "text": "Guide : constituer son dossier de candidature"
+      },
+      {
+        "href": "/guides/questions-oral-jury-concours-maroc",
+        "text": "Guide : 25 questions fréquentes à l'oral"
+      },
+      {
+        "href": "/concours",
+        "text": "Les concours ouverts"
+      }
+    ],
+    "ar": {
+      "title": "رسالة التحفيز والسيرة الذاتية للمباريات العمومية: نماذج ونصائح",
+      "description": "متى تطلبها الإدارة، ودورها في الانتقاء والشفوي، وتصميم رسالة تحفيز فعالة وسيرة ذاتية واضحة من صفحة واحدة، والأخطاء التي يجب تجنبها.",
+      "sections": [
+        {
+          "title": "متى تطلب؟",
+          "paragraphs": [
+            "لائحة وثائق القرار هي المرجع. تطلب غالبا في المؤسسات والمقاولات العمومية ومناصب الأطر والانتقاء على الملف. وحتى إن لم تطلب، فالسيرة الذاتية تساعدك في الشفوي."
+          ]
+        },
+        {
+          "title": "رسالة التحفيز في أربع فقرات",
+          "bullets": [
+            "الموضوع: المنصب ومرجع المباراة.",
+            "أنت: شهادتك كما يطلبها الإعلان، وأهم تجربة أو كفاءة مع مثال.",
+            "هم: ما يجذبك في مهام الإدارة مع مهمة أو مشروع حقيقي.",
+            "الخاتمة: استعدادك لاجتياز الاختبارات وعبارة مهذبة."
+          ]
+        },
+        {
+          "title": "السيرة الذاتية",
+          "bullets": [
+            "صفحة واحدة: المعلومات الشخصية، التكوين بالتسمية الدقيقة للشهادة، التجارب مع الإنجازات، الكفاءات واللغات.",
+            "كل معلومة يجب أن تكون قابلة للإثبات.",
+            "كيّف الرسالة والسيرة مع كل مباراة باستعمال كلمات الإعلان.",
+            "احفظ الملف بصيغة PDF باسم واضح."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/guides/dossier-candidature-concours-maroc",
+          "text": "دليل: كيف تُعدّ ملف الترشيح"
+        },
+        {
+          "href": "/guides/questions-oral-jury-concours-maroc",
+          "text": "دليل: 25 سؤالا متكررا في الشفوي"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "concours-collectivites-territoriales-communes-maroc",
+    "title": "Concours des communes, provinces et régions : ce qu'il faut savoir",
+    "description": "Qui recrute dans les collectivités territoriales, les textes qui encadrent leurs concours, les compétences des communes et des régions à réviser, et les particularités des avis publiés par les collectivités.",
+    "updatedAt": "2026-12-02",
+    "sections": [
+      {
+        "title": "Des recrutements nombreux et proches de chez vous",
+        "paragraphs": [
+          "Les collectivités territoriales (communes, préfectures et provinces, régions) recrutent régulièrement des administrateurs, techniciens, ingénieurs, adjoints et autres cadres. Leurs avis sont publiés sur le portail de l'emploi public comme ceux de l'État. Pour de nombreux candidats, ce sont des postes proches de leur ville, avec un nombre de places souvent réduit par avis mais des concours fréquents."
+        ]
+      },
+      {
+        "title": "Les textes à connaître",
+        "paragraphs": [
+          "Les collectivités sont régies par trois lois organiques de 2015 : n° 111-14 relative aux régions, n° 112-14 relative aux préfectures et provinces, et n° 113-14 relative aux communes. Pour les concours, les conditions et programmes sont fixés par l'arrêté du ministre de l'Intérieur n° 1168.24 du 6 mai 2024, que les arrêtés des collectivités citent dans leur préambule.",
+          "Ces textes ne servent pas qu'à comprendre l'avis : ils sont au cœur du programme. Les épreuves portent souvent sur les compétences et le fonctionnement des collectivités, en plus de la spécialité."
+        ]
+      },
+      {
+        "title": "Les compétences à réviser",
+        "bullets": [
+          "La commune : services publics de proximité, notamment la distribution d'eau potable et d'électricité, l'assainissement, la collecte et le traitement des déchets, l'éclairage public, le transport public urbain, la circulation, les marchés communaux, les abattoirs et les cimetières, ainsi que l'urbanisme de proximité.",
+          "La préfecture et la province : le développement social, notamment en milieu rural, et la mutualisation entre communes.",
+          "La région : le développement économique, social et culturel intégré et durable, l'aménagement du territoire, la formation professionnelle et l'attractivité.",
+          "Les trois catégories de compétences : propres, partagées avec l'État et transférées par l'État.",
+          "Les organes : conseil élu, président, bureau, commissions ; le rôle des walis et gouverneurs (contrôle administratif)."
+        ]
+      },
+      {
+        "title": "Les particularités des avis de collectivités",
+        "bullets": [
+          "Peu de postes par avis, parfois un seul : lisez la spécialité exacte.",
+          "Dépôt souvent sur place ou par courrier au siège de la collectivité, ou via une plateforme indiquée : vérifiez le mode et l'heure limite.",
+          "Des écrits sur les compétences de la collectivité et sur la spécialité, puis un oral devant un jury.",
+          "Une publication des listes sur le portail et sur le site ou au siège de la collectivité.",
+          "Des affectations dans la collectivité elle-même : renseignez-vous sur ses projets avant l'oral."
+        ]
+      },
+      {
+        "title": "Comment se préparer",
+        "paragraphs": [
+          "Lisez les trois lois organiques au moins pour les titres consacrés aux compétences et aux organes, et faites une fiche par collectivité. Entraînez-vous avec des QCM portant sur ces textes. Pour l'oral, préparez une fiche sur la collectivité qui recrute : population, projets, plan d'action, services. Le programme d'action de la commune ou le programme de développement régional sont de bonnes sources lorsqu'ils sont publiés."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "/preparation",
+        "text": "QCM et dossiers de préparation"
+      },
+      {
+        "href": "/guides/culture-generale-concours-maroc-themes",
+        "text": "Guide : culture générale (régionalisation, textes clés)"
+      },
+      {
+        "href": "/guides/lire-arrete-concours-maroc",
+        "text": "Guide : lire un arrêté de concours"
+      }
+    ],
+    "ar": {
+      "title": "مباريات الجماعات والعمالات والأقاليم والجهات: ما يجب معرفته",
+      "description": "من يوظف في الجماعات الترابية، والنصوص المؤطرة لمبارياتها، واختصاصات الجماعات والجهات التي يجب مراجعتها، وخصوصيات إعلاناتها.",
+      "sections": [
+        {
+          "title": "توظيفات قريبة منك",
+          "paragraphs": [
+            "توظف الجماعات الترابية بانتظام متصرفين وتقنيين ومهندسين ومساعدين، وتنشر إعلاناتها على بوابة التشغيل العمومي. عدد المناصب في كل إعلان قليل، لكن المباريات متكررة."
+          ]
+        },
+        {
+          "title": "النصوص والاختصاصات",
+          "bullets": [
+            "القوانين التنظيمية لسنة 2015: 111.14 (الجهات)، 112.14 (العمالات والأقاليم)، 113.14 (الجماعات).",
+            "قرار وزير الداخلية رقم 1168.24 الصادر في 6 ماي 2024 يحدد شروط وبرامج المباريات.",
+            "الجماعة: المرافق العمومية للقرب، كتوزيع الماء والكهرباء، والتطهير، وجمع النفايات، والإنارة العمومية، والنقل الحضري، والأسواق، والمجازر، والمقابر.",
+            "العمالة والإقليم: التنمية الاجتماعية خاصة في الوسط القروي.",
+            "الجهة: التنمية الاقتصادية والاجتماعية والثقافية المندمجة والمستدامة، وإعداد التراب، والتكوين المهني.",
+            "الاختصاصات ذاتية ومشتركة مع الدولة ومنقولة منها."
+          ]
+        },
+        {
+          "title": "خصوصيات الإعلانات والتحضير",
+          "bullets": [
+            "مناصب قليلة لكل إعلان: اقرأ التخصص بدقة.",
+            "الإيداع غالبا بمقر الجماعة أو بالبريد أو عبر منصة: تحقق من الطريقة والساعة.",
+            "كتابي حول اختصاصات الجماعة والتخصص، ثم شفوي.",
+            "حضّر بطاقة عن الجماعة الموظفة ومشاريعها قبل الشفوي."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/preparation",
+          "text": "أسئلة وملفات التحضير"
+        },
+        {
+          "href": "/guides/culture-generale-concours-maroc-themes",
+          "text": "دليل: الثقافة العامة للمباريات"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "choisir-concours-selon-diplome-maroc",
+    "title": "Quels concours passer selon son diplôme ? Le guide par niveau d'études",
+    "description": "Bac, bac+2, licence, master, diplôme d'ingénieur : comment repérer les grades et les concours accessibles avec votre diplôme, éviter les candidatures refusées et organiser plusieurs candidatures en même temps.",
+    "updatedAt": "2026-12-02",
+    "sections": [
+      {
+        "title": "Le diplôme décide du grade",
+        "paragraphs": [
+          "Dans la fonction publique, chaque grade correspond à un niveau de diplôme fixé par les textes (notamment le décret n° 2-12-90 du 30 avril 2012 relatif aux diplômes exigés pour l'accès aux grades). C'est pourquoi un même concours peut être ouvert avec des grades différents selon le diplôme. Le point de départ est donc simple : savoir précisément quel diplôme vous avez, avec son intitulé exact et sa spécialité.",
+          "Les correspondances les plus fréquentes sont détaillées dans notre guide sur le déroulement des concours (par exemple licence pour administrateur 3e grade, master pour administrateur 2e grade, diplôme de technicien spécialisé pour technicien 3e grade). L'avis de chaque concours reste la référence : certains acceptent des diplômes équivalents, d'autres non."
+        ]
+      },
+      {
+        "title": "Trouver les concours de votre niveau sur KounKour",
+        "bullets": [
+          "La page « Concours par niveau d'études » regroupe les concours ouverts par diplôme exigé.",
+          "La page « Concours par grade » permet de suivre un grade précis (administrateur, technicien, ingénieur…).",
+          "Les pages par organisme et par ville aident à cibler une administration ou une région.",
+          "Sur chaque fiche, la rubrique « Qui peut se présenter ? » reprend le diplôme exact exigé par l'arrêté."
+        ]
+      },
+      {
+        "title": "Diplôme et spécialité : la vérification qui évite le refus",
+        "paragraphs": [
+          "La majorité des dossiers écartés le sont pour un diplôme ou une spécialité qui ne correspond pas. Comparez mot à mot l'intitulé de votre diplôme à celui de l'avis. Si l'avis cite plusieurs spécialités, la vôtre doit y figurer ou être clairement couverte. Pour un diplôme étranger ou privé, l'équivalence doit être reconnue officiellement avant la date limite.",
+          "En cas de doute, contactez l'administration avant la date limite et gardez une trace écrite de sa réponse."
+        ]
+      },
+      {
+        "title": "Diplôme supérieur au grade demandé",
+        "paragraphs": [
+          "Vous pouvez en général vous présenter à un concours d'un grade inférieur à votre diplôme si l'avis le permet, mais vous serez recruté dans le grade du concours. C'est un choix stratégique : plus de concours accessibles d'un côté, un grade et une rémunération de départ inférieurs de l'autre. Réfléchissez aussi aux possibilités d'avancement prévues par le statut du corps."
+        ]
+      },
+      {
+        "title": "Organiser plusieurs candidatures",
+        "bullets": [
+          "Un tableau simple : concours, date limite, mode de dépôt, pièces, date de l'écrit, lien de l'arrêté.",
+          "Un dossier numérique par concours avec les scans prêts (diplôme, relevés, CIN, CV).",
+          "Les dates d'écrit qui se chevauchent : choisissez selon vos chances réelles et la spécialité.",
+          "Les alertes KounKour pour être prévenu des nouveaux concours de votre profil.",
+          "La préparation mutualisée : culture générale et institutions servent pour presque tous les concours."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "/niveaux",
+        "text": "Concours par niveau d'études"
+      },
+      {
+        "href": "/grades",
+        "text": "Concours par grade"
+      },
+      {
+        "href": "/guides/deroulement-concours-fonction-publique-maroc",
+        "text": "Guide : grades, échelles et étapes du concours"
+      }
+    ],
+    "ar": {
+      "title": "أي مباريات تجتاز حسب شهادتك؟ الدليل حسب المستوى الدراسي",
+      "description": "باكالوريا، باك+2، إجازة، ماستر، دبلوم مهندس: كيف تعرف الدرجات والمباريات المتاحة بشهادتك، وتتجنب رفض الترشيح، وتنظم عدة ترشيحات.",
+      "sections": [
+        {
+          "title": "الشهادة تحدد الدرجة",
+          "paragraphs": [
+            "لكل درجة مستوى شهادة تحدده النصوص، خاصة المرسوم رقم 2.12.90 الصادر في 30 أبريل 2012. ابدأ بمعرفة التسمية الدقيقة لشهادتك وتخصصها، ثم قارنها بالإعلان، فهو المرجع."
+          ]
+        },
+        {
+          "title": "كيف تجد مبارياتك على كونكور",
+          "bullets": [
+            "صفحة المباريات حسب المستوى الدراسي.",
+            "صفحة المباريات حسب الدرجة.",
+            "صفحات المؤسسات والمدن.",
+            "في كل بطاقة: «من يمكنه الترشح؟» مع الشهادة المطلوبة."
+          ]
+        },
+        {
+          "title": "نصائح أساسية",
+          "bullets": [
+            "أغلب الملفات المرفوضة سببها شهادة أو تخصص غير مطابق: قارن حرفيا.",
+            "الشهادة الأجنبية أو الخاصة تحتاج معادلة رسمية قبل آخر أجل.",
+            "يمكن غالبا الترشح لدرجة أدنى من شهادتك إذا سمح الإعلان، لكن التوظيف يكون في درجة المباراة.",
+            "نظم ترشيحاتك في جدول: المباراة، الأجل، الوثائق، تاريخ الكتابي، رابط القرار.",
+            "فعّل تنبيهات كونكور لتصلك المباريات المناسبة لملفك."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/niveaux",
+          "text": "المباريات حسب المستوى الدراسي"
+        },
+        {
+          "href": "/grades",
+          "text": "المباريات حسب الدرجة"
+        }
+      ]
+    }
+  },
 ];
 
 export const guideText = (g: Guide, lang: 'fr' | 'ar'): GuideText => (lang === 'ar' ? g.ar : g);
