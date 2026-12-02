@@ -39,7 +39,10 @@ const GRAPH = 'https://graph.facebook.com/v26.0';
 const RUPLOAD = 'https://rupload.facebook.com/video-upload/v26.0';
 const KEY = process.env.RADAR_KEY;
 const PW = existsSync('/opt/node22/lib/node_modules/playwright/index.mjs') ? '/opt/node22/lib/node_modules/playwright/index.mjs' : 'playwright';
-const TZ = 'Africa/Casablanca';
+// Heure du Maroc = UTC+1. Les données de fuseau de Node (ICU) placent « Africa/Casablanca » à UTC+0 :
+// les reels programmés « 13h10 » sortaient à 14h10 (constaté le 02/12/2026). Fuseau fixe UTC+1
+// (« Etc/GMT-1 », signe inversé par convention POSIX). Pendant le Ramadan (UTC+0), retirer 1 h.
+const TZ = 'Etc/GMT-1';
 
 const today = new Date().toLocaleDateString('en-CA', { timeZone: TZ });
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];

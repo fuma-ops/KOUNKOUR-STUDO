@@ -13,7 +13,10 @@ const ANON = 'sb_publishable_NDfSoclOWPEYipwD4JNVKw_L3lZwqJp';
 const GRAPH = 'https://graph.facebook.com/v26.0';
 const IG_USER = '17841464381628855'; // @kounkourmaroc
 const KEY = process.env.RADAR_KEY;
-const TZ = 'Africa/Casablanca';
+// Heure du Maroc = UTC+1. Les données de fuseau de Node (ICU) placent « Africa/Casablanca » à UTC+0 :
+// les reels programmés « 13h10 » sortaient à 14h10 (constaté le 02/12/2026). Fuseau fixe UTC+1
+// (« Etc/GMT-1 », signe inversé par convention POSIX). Pendant le Ramadan (UTC+0), retirer 1 h.
+const TZ = 'Etc/GMT-1';
 
 async function rest(path, body) {
   const r = await fetch(URL + path, { method: 'POST', headers: { apikey: ANON, Authorization: `Bearer ${ANON}`, 'x-radar-key': KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
