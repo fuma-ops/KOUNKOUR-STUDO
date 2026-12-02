@@ -481,6 +481,675 @@ export const GUIDES: Guide[] = [
       ]
     },
   },
+  {
+    "slug": "lire-arrete-concours-maroc",
+    "title": "Lire un arrêté de concours : la méthode rubrique par rubrique",
+    "description": "Préambule, postes, spécialités, conditions, épreuves, coefficients, notes éliminatoires, pièces et dates : comment lire l'arrêté officiel d'un concours sans rien rater, avec les pièges les plus fréquents.",
+    "updatedAt": "2026-12-02",
+    "sections": [
+      {
+        "title": "Avis, arrêté, décision : quel texte fait foi ?",
+        "paragraphs": [
+          "Sur le portail de l'emploi public, chaque concours apparaît d'abord sous la forme d'un avis court : intitulé, nombre de postes, date limite, mode de dépôt. Cet avis est un résumé. Le texte qui fait foi est l'arrêté (ou la décision) signé par l'autorité qui organise le concours, presque toujours joint en PDF. C'est lui qui fixe les conditions, les épreuves et les pièces du dossier.",
+          "Prenez donc l'habitude de télécharger l'arrêté et de le garder jusqu'à la fin du concours. Si l'avis et l'arrêté ne disent pas la même chose, c'est l'arrêté qui compte. Les fiches KounKour sont établies à partir de ce texte et renvoient toujours vers lui."
+        ]
+      },
+      {
+        "title": "Le préambule : les « vu » ne sont pas du remplissage",
+        "paragraphs": [
+          "Un arrêté commence par une liste de textes précédés de « Vu » : le statut général de la fonction publique, le décret n° 2-11-621 du 25 novembre 2011 sur l'organisation des concours, puis le statut particulier du corps concerné (par exemple celui des administrateurs, des techniciens ou des ingénieurs). Pour les collectivités territoriales, l'arrêté du ministre de l'Intérieur qui fixe les conditions et programmes de leurs concours est aussi cité.",
+          "Vous n'avez pas besoin de lire tous ces textes, mais repérez le statut particulier cité : il vous dit dans quel corps vous serez recruté, ce qui détermine votre grade, votre échelle et vos possibilités d'avancement. C'est aussi une bonne source de révision pour l'oral, car le jury attend que vous connaissiez le cadre de votre futur métier."
+        ]
+      },
+      {
+        "title": "Les postes et les spécialités",
+        "paragraphs": [
+          "Le premier article donne le nombre de postes, souvent réparti par spécialité, parfois par ville ou par région d'affectation. Lisez ce tableau avec attention : un concours de « 20 postes » peut n'offrir qu'un seul poste dans votre spécialité.",
+          "La plupart des arrêtés réservent une partie des postes à certaines catégories (pupilles de la Nation, anciens militaires et anciens combattants, personnes en situation de handicap). Si vous relevez de l'une d'elles, le justificatif fait partie du dossier. Certains arrêtés précisent aussi qu'on ne peut postuler qu'à une seule spécialité ou à un seul centre d'examen : ne vous dispersez pas, une double candidature peut être écartée."
+        ]
+      },
+      {
+        "title": "Les conditions d'accès : diplôme, âge, situation",
+        "paragraphs": [
+          "Le diplôme est la condition qui élimine le plus de dossiers. L'arrêté indique le diplôme exigé et, souvent, la spécialité exacte. Comparez l'intitulé de votre diplôme mot à mot : une filière voisine n'est pas automatiquement acceptée. Si l'arrêté parle de « diplôme équivalent », l'équivalence doit être reconnue officiellement.",
+          "Pour l'âge, repérez deux éléments : la limite (souvent 40 ans, parfois 45 ans pour certains grades) et la date à laquelle elle est calculée. Les fonctionnaires qui se présentent doivent en général fournir l'autorisation de leur administration : demandez-la tôt, les délais internes sont parfois longs."
+        ]
+      },
+      {
+        "title": "Les épreuves : nature, durée et coefficient",
+        "paragraphs": [
+          "L'article sur les épreuves est le plus important pour votre préparation. Pour chaque épreuve, notez sa nature (sujet général, questions de spécialité, QCM, épreuve pratique, entretien), sa durée et son coefficient. Le coefficient vous dit où mettre votre énergie : avec un écrit au coefficient 4 et un oral au coefficient 3, l'écrit pèse 4 sur 7, soit environ 57 % de la note finale.",
+          "Cherchez ensuite les notes éliminatoires (par exemple toute note inférieure à 5 sur 20) et le seuil d'admissibilité pour passer de l'écrit à l'oral. Un candidat très fort dans une matière peut être éliminé par une seule copie faible. Certains arrêtés prévoient une présélection sur dossier ou limitent le nombre de candidats convoqués à l'écrit : lisez comment elle se fait, car elle peut dépendre des notes ou des mentions du diplôme."
+        ]
+      },
+      {
+        "title": "Le dossier, le dépôt et le calendrier",
+        "paragraphs": [
+          "La liste des pièces de l'arrêté est la seule qui compte : ne vous fiez pas à la liste d'un autre concours, même de la même administration. Repérez le mode de dépôt (en ligne, sur place, par courrier), la date et l'heure limites, et pour le courrier, si c'est la date d'envoi ou de réception qui est prise en compte.",
+          "Notez aussi où seront publiées les listes : dans la plupart des arrêtés, la publication sur le portail de l'emploi public et sur le site de l'administration vaut convocation. Vous ne recevrez peut-être aucun courrier : c'est à vous de surveiller les listes."
+        ]
+      },
+      {
+        "title": "Votre fiche de lecture en 10 questions",
+        "bullets": [
+          "Quel est le texte de référence (arrêté ou décision) et l'ai-je téléchargé ?",
+          "Combien de postes dans MA spécialité, et où seront-ils affectés ?",
+          "Mon diplôme correspond-il exactement à celui demandé ?",
+          "Suis-je dans la limite d'âge, calculée à la date indiquée ?",
+          "Ai-je besoin d'une autorisation (fonctionnaire) ou d'un justificatif (poste réservé) ?",
+          "Quelles épreuves, quelles durées, quels coefficients ?",
+          "Y a-t-il une note éliminatoire ou une présélection ?",
+          "Quelles pièces exactement, et dans quel format ?",
+          "Comment et avant quelle date et quelle heure déposer ?",
+          "Où et comment les listes seront-elles publiées ?"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "/concours",
+        "text": "Les concours ouverts en ce moment"
+      },
+      {
+        "href": "/guides/dossier-candidature-concours-maroc",
+        "text": "Guide : constituer son dossier de candidature"
+      },
+      {
+        "href": "/guides/deroulement-concours-fonction-publique-maroc",
+        "text": "Guide : comment se déroule un concours"
+      }
+    ],
+    "ar": {
+      "title": "كيف تقرأ قرار المباراة: الطريقة بندا ببند",
+      "description": "الديباجة، عدد المناصب، التخصصات، الشروط، الاختبارات، المعاملات، النقط الإقصائية، الوثائق والآجال: كيف تقرأ القرار الرسمي للمباراة دون أن يفوتك شيء.",
+      "sections": [
+        {
+          "title": "الإعلان أم القرار: أي نص هو المرجع؟",
+          "paragraphs": [
+            "يظهر كل إعلان على بوابة التشغيل العمومي في شكل ملخص قصير: التسمية، عدد المناصب، آخر أجل، وطريقة الإيداع. أما النص المرجعي فهو القرار أو المقرر الموقع من الجهة المنظمة، والمرفق غالبا بصيغة PDF. هو الذي يحدد الشروط والاختبارات ووثائق الملف.",
+            "حمّل القرار واحتفظ به إلى نهاية المباراة. وإذا اختلف الإعلان عن القرار، فالعبرة بالقرار. بطاقات كونكور تنجز انطلاقا من هذا النص وتحيل عليه دائما."
+          ]
+        },
+        {
+          "title": "الديباجة: نصوص «بناء على» ليست حشوا",
+          "paragraphs": [
+            "يبدأ القرار بلائحة نصوص: النظام الأساسي العام للوظيفة العمومية، والمرسوم رقم 2.11.621 الصادر في 25 نونبر 2011 المتعلق بتنظيم المباريات، ثم النظام الأساسي الخاص بالهيئة المعنية. حدد هذا النظام الخاص: فهو يبين الهيئة التي ستوظف فيها، ودرجتك وسلمك وإمكانيات الترقي، كما يفيدك في التحضير للشفوي."
+          ]
+        },
+        {
+          "title": "المناصب والتخصصات والشروط",
+          "paragraphs": [
+            "المادة الأولى تحدد عدد المناصب حسب التخصص وأحيانا حسب المدينة. مباراة «20 منصبا» قد لا تتضمن إلا منصبا واحدا في تخصصك. أغلب القرارات تخصص نسبة من المناصب لفئات معينة، وبعضها يمنع الترشح لأكثر من تخصص أو مركز امتحان.",
+            "الشهادة هي الشرط الذي يقصي أكبر عدد من الملفات: قارن تسمية شهادتك حرفيا مع المطلوب. وبالنسبة للسن، انتبه إلى الحد الأقصى وإلى التاريخ الذي يحسب فيه. والموظفون يحتاجون غالبا إلى ترخيص إدارتهم، فاطلبه مبكرا."
+          ]
+        },
+        {
+          "title": "الاختبارات: النوع والمدة والمعامل",
+          "paragraphs": [
+            "سجّل لكل اختبار نوعه ومدته ومعامله. المعامل يدلك على أين تضع مجهودك: إذا كان معامل الكتابي 4 ومعامل الشفوي 3، فالكتابي يمثل 4 من 7، أي حوالي 57٪ من النقطة النهائية. ابحث كذلك عن النقطة الإقصائية وعتبة المرور إلى الشفوي، وعن الانتقاء الأولي إن وجد."
+          ]
+        },
+        {
+          "title": "بطاقة القراءة في 10 أسئلة",
+          "bullets": [
+            "ما هو النص المرجعي وهل حملته؟",
+            "كم منصبا في تخصصي وأين التعيين؟",
+            "هل شهادتي مطابقة تماما للمطلوب؟",
+            "هل أنا داخل حد السن في التاريخ المحدد؟",
+            "هل أحتاج إلى ترخيص أو وثيقة إثبات؟",
+            "ما هي الاختبارات ومددها ومعاملاتها؟",
+            "هل توجد نقطة إقصائية أو انتقاء أولي؟",
+            "ما هي الوثائق المطلوبة بالضبط؟",
+            "كيف ومتى (التاريخ والساعة) أودع الملف؟",
+            "أين وكيف ستنشر اللوائح؟"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/concours",
+          "text": "المباريات المفتوحة حاليا"
+        },
+        {
+          "href": "/guides/dossier-candidature-concours-maroc",
+          "text": "دليل: كيف تُعدّ ملف الترشيح"
+        },
+        {
+          "href": "/guides/deroulement-concours-fonction-publique-maroc",
+          "text": "دليل: كيف تمر مباراة التوظيف"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "planning-revision-concours-4-semaines",
+    "title": "Préparer un concours en 4 semaines : le planning de révision semaine par semaine",
+    "description": "Un plan concret pour les quatre semaines qui précèdent l'écrit : diagnostic, bases, spécialité, épreuves blanches et dernière ligne droite, avec une routine quotidienne adaptée à ceux qui travaillent.",
+    "updatedAt": "2026-12-02",
+    "sections": [
+      {
+        "title": "Avant de commencer : le diagnostic (jour 1)",
+        "paragraphs": [
+          "Une bonne préparation part du programme de VOTRE concours, pas d'un programme général. Relisez l'article de l'arrêté consacré aux épreuves et écrivez sur une page : chaque épreuve, sa durée, son coefficient, et ce qu'elle porte (culture générale, spécialité, QCM, rédaction, pratique, oral).",
+          "Faites ensuite un test sans préparation : un QCM corrigé du même métier ou un ancien sujet, en temps limité. Notez votre score par thème. Ce diagnostic vous dit où vous perdez le plus de points : c'est là que vos quatre semaines doivent aller en priorité, en tenant compte des coefficients."
+        ]
+      },
+      {
+        "title": "Les trois principes qui font progresser",
+        "bullets": [
+          "Se tester plutôt que relire : refaire des questions de mémoire fixe beaucoup mieux qu'une relecture passive.",
+          "Espacer les révisions : revoir un chapitre le lendemain, puis trois jours après, puis la semaine suivante.",
+          "S'entraîner dans les conditions de l'épreuve : même durée, sans téléphone, sans notes. La gestion du temps se travaille.",
+          "Corriger chaque erreur : une fiche « mes erreurs » relue chaque semaine vaut plus qu'un nouveau chapitre."
+        ]
+      },
+      {
+        "title": "Semaine 1 : les bases",
+        "paragraphs": [
+          "Consacrez la première semaine aux fondamentaux qui reviennent dans presque tous les concours : les institutions (Constitution de 2011, Parlement, gouvernement, collectivités territoriales), les grands textes de l'administration, et les notions de base de votre spécialité. Faites une fiche d'une page par thème.",
+          "Chaque jour, terminez par 20 à 30 questions de QCM sur les thèmes du jour. Le dimanche, refaites les questions ratées de la semaine."
+        ]
+      },
+      {
+        "title": "Semaine 2 : la spécialité en profondeur",
+        "paragraphs": [
+          "La deuxième semaine va à la spécialité, car c'est souvent elle qui porte le plus gros coefficient. Reprenez les cours de votre diplôme sur les points listés par le programme du concours, et cherchez des sujets de concours précédents du même métier : ils montrent le niveau attendu et les thèmes qui reviennent.",
+          "Continuez le QCM quotidien, mais mélangez désormais bases et spécialité. Pour un écrit rédigé, entraînez-vous à faire un plan détaillé en 20 minutes sur un sujet par jour."
+        ]
+      },
+      {
+        "title": "Semaine 3 : les épreuves blanches",
+        "paragraphs": [
+          "Programmez au moins deux épreuves blanches complètes, à l'heure réelle du concours si vous la connaissez. Corrigez-vous ensuite honnêtement : la correction compte autant que l'épreuve. Mesurez le temps passé par partie et repérez où vous perdez des minutes.",
+          "Entre les épreuves blanches, retravaillez uniquement les thèmes faibles révélés par vos erreurs. Si votre concours comporte des tests psychotechniques, ajoutez 20 minutes d'exercices chronométrés par jour."
+        ]
+      },
+      {
+        "title": "Semaine 4 : consolider et préparer le jour J",
+        "paragraphs": [
+          "La dernière semaine ne sert pas à apprendre de nouveaux chapitres. Relisez vos fiches, votre fiche d'erreurs et refaites des QCM courts. Préparez aussi l'oral si l'arrêté en prévoit un : présentation de deux minutes, motivation pour le poste, connaissance de l'administration qui recrute.",
+          "Réglez la logistique : convocation ou liste des admis, pièce d'identité, trajet, heure d'arrivée. Les deux derniers jours, dormez normalement : une nuit blanche fait perdre plus de points qu'elle n'en rapporte."
+        ]
+      },
+      {
+        "title": "Une journée type quand on travaille (2 h 30)",
+        "bullets": [
+          "45 min : une fiche de cours (nouveau thème ou révision espacée).",
+          "45 min : 30 questions de QCM chronométrées.",
+          "30 min : correction détaillée et mise à jour de la fiche d'erreurs.",
+          "30 min : actualité de l'administration et des grands chantiers du pays, à partir de sources officielles.",
+          "Le week-end : une épreuve blanche (semaines 3 et 4) ou un bloc de 3 heures sur la spécialité."
+        ]
+      },
+      {
+        "title": "S'il vous reste moins de 4 semaines",
+        "paragraphs": [
+          "Gardez le même ordre, mais comprimez : quelques jours de bases, puis la spécialité selon les coefficients, et au moins une épreuve blanche. Avec une seule semaine, concentrez-vous sur le QCM quotidien, la fiche d'erreurs et l'épreuve au plus gros coefficient."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "/preparation",
+        "text": "Dossiers de préparation et QCM corrigés"
+      },
+      {
+        "href": "/guides/reussir-ecrit-oral-concours-maroc",
+        "text": "Guide : réussir l'écrit et l'oral"
+      },
+      {
+        "href": "/tests-psychotechniques/en-ligne",
+        "text": "S'entraîner aux tests psychotechniques"
+      }
+    ],
+    "ar": {
+      "title": "التحضير للمباراة في 4 أسابيع: برنامج المراجعة أسبوعا بأسبوع",
+      "description": "خطة عملية للأسابيع الأربعة التي تسبق الكتابي: التشخيص، الأساسيات، التخصص، الاختبارات التجريبية والمرحلة الأخيرة، مع برنامج يومي يناسب من يعمل.",
+      "sections": [
+        {
+          "title": "قبل البدء: التشخيص (اليوم الأول)",
+          "paragraphs": [
+            "انطلق من برنامج مباراتك أنت كما يحدده القرار: اكتب كل اختبار ومدته ومعامله ومضمونه. ثم أجب على أسئلة مصححة من نفس المهنة في وقت محدد دون تحضير، وسجّل نتيجتك حسب المحاور. هذا التشخيص يبين لك أين تضيع أكبر عدد من النقط، فتوجه إليه وقتك مع مراعاة المعاملات."
+          ]
+        },
+        {
+          "title": "ثلاثة مبادئ للتقدم",
+          "bullets": [
+            "اختبر نفسك بدل إعادة القراءة فقط.",
+            "باعد بين المراجعات: غدا، ثم بعد ثلاثة أيام، ثم بعد أسبوع.",
+            "تدرّب في ظروف الاختبار: نفس المدة، دون هاتف ولا مذكرات.",
+            "صحح كل خطأ ودوّنه في «بطاقة أخطائي» وراجعها كل أسبوع."
+          ]
+        },
+        {
+          "title": "الأسابيع الأربعة",
+          "bullets": [
+            "الأسبوع 1: الأساسيات (المؤسسات، دستور 2011، الجماعات الترابية، مبادئ التخصص) مع 20 إلى 30 سؤالا يوميا.",
+            "الأسبوع 2: التخصص بعمق، ومواضيع مباريات سابقة لنفس المهنة، وتصميم مفصل لموضوع كل يوم.",
+            "الأسبوع 3: اختباران تجريبيان كاملان على الأقل، وتصحيح صارم، ثم العمل على نقط الضعف.",
+            "الأسبوع 4: مراجعة البطاقات وبطاقة الأخطاء، والتحضير للشفوي، وتنظيم يوم الامتحان، والنوم الكافي."
+          ]
+        },
+        {
+          "title": "يوم نموذجي لمن يعمل (ساعتان ونصف)",
+          "bullets": [
+            "45 دقيقة: بطاقة درس.",
+            "45 دقيقة: 30 سؤالا في وقت محدد.",
+            "30 دقيقة: تصحيح مفصل وتحديث بطاقة الأخطاء.",
+            "30 دقيقة: مستجدات الإدارة والأوراش الكبرى من مصادر رسمية.",
+            "نهاية الأسبوع: اختبار تجريبي أو 3 ساعات في التخصص."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/preparation",
+          "text": "ملفات التحضير وأسئلة كونكور المصححة"
+        },
+        {
+          "href": "/guides/reussir-ecrit-oral-concours-maroc",
+          "text": "دليل: كيف تنجح في الكتابي والشفوي"
+        },
+        {
+          "href": "/tests-psychotechniques/en-ligne",
+          "text": "تدرّب على الاختبارات النفسية التقنية"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tests-psychotechniques-concours-methode",
+    "title": "Tests psychotechniques aux concours : les 6 familles d'exercices et la méthode",
+    "description": "Matrices, dominos, cubes, logique mécanique, attention et suites logiques : ce que mesure chaque famille de tests psychotechniques, la méthode pour la résoudre et un plan d'entraînement chronométré.",
+    "updatedAt": "2026-12-02",
+    "sections": [
+      {
+        "title": "Ce que mesurent ces tests",
+        "paragraphs": [
+          "Les tests psychotechniques ne vérifient pas des connaissances : ils mesurent des aptitudes, comme le raisonnement logique, la représentation dans l'espace, la concentration ou la rapidité. Certains concours en prévoient, notamment pour des métiers où la vigilance et le sang-froid comptent ; l'arrêté du concours ou la convocation le précise.",
+          "La bonne nouvelle : ces aptitudes progressent nettement avec l'entraînement, surtout parce qu'on apprend à reconnaître les types d'exercices et à gérer le temps. Un candidat qui découvre le format le jour J perd des minutes précieuses à comprendre la consigne."
+        ]
+      },
+      {
+        "title": "1. Les matrices (type Raven)",
+        "paragraphs": [
+          "Une grille de figures dont la dernière case manque : il faut trouver la figure qui complète la logique. Méthode : lisez la grille ligne par ligne, puis colonne par colonne, et cherchez ce qui change (nombre d'éléments, rotation, couleur, position, ajout ou suppression). Formulez la règle avant de regarder les réponses, puis éliminez les propositions qui ne la respectent pas."
+        ]
+      },
+      {
+        "title": "2. Les dominos",
+        "paragraphs": [
+          "Une suite de dominos dont il faut trouver le dernier. Les deux moitiés évoluent souvent indépendamment : l'une peut augmenter de 1, l'autre diminuer de 2, en recommençant après 6 (les valeurs vont de 0 à 6). Méthode : écrivez séparément la suite du haut et la suite du bas, cherchez la progression de chacune, et pensez aux suites alternées (une case sur deux)."
+        ]
+      },
+      {
+        "title": "3. Les cubes et les patrons",
+        "paragraphs": [
+          "Il faut reconnaître le cube obtenu en pliant un patron, ou compter des cubes dans un assemblage. Méthode : repérez deux faces opposées sur le patron (elles ne peuvent jamais être visibles ensemble), puis vérifiez l'orientation d'un motif par rapport à ses voisins. Pour les assemblages, comptez étage par étage sans oublier les cubes cachés qui soutiennent les autres."
+        ]
+      },
+      {
+        "title": "4. La logique mécanique",
+        "paragraphs": [
+          "Engrenages, poulies, leviers, vases communicants : on demande dans quel sens tourne une roue ou quelle force est nécessaire. Retenez quelques règles simples : deux engrenages en contact tournent en sens inverse, une courroie croisée inverse aussi le sens, et un levier demande moins de force quand on appuie loin du point d'appui. Dessinez des flèches sur le brouillon pour suivre le mouvement."
+        ]
+      },
+      {
+        "title": "5. L'attention et le barrage",
+        "paragraphs": [
+          "Il faut barrer dans une grille tous les signes identiques à un modèle, le plus vite possible et sans erreur. La vitesse compte, mais les oublis et les erreurs coûtent souvent des points. Méthode : avancez ligne par ligne, toujours dans le même sens, sans revenir en arrière, et gardez un rythme régulier plutôt que des accélérations."
+        ]
+      },
+      {
+        "title": "6. Les suites logiques",
+        "paragraphs": [
+          "Une suite de nombres ou de lettres dont il faut trouver le terme suivant. Calculez d'abord les écarts entre termes successifs, puis les écarts entre ces écarts. Si rien n'apparaît, testez une multiplication, une suite alternée (deux suites imbriquées) ou une opération sur les deux termes précédents. Pour les lettres, remplacez-les par leur rang dans l'alphabet."
+        ]
+      },
+      {
+        "title": "Gérer le temps le jour du test",
+        "bullets": [
+          "Lisez la consigne et l'exemple jusqu'au bout : c'est là que la règle du jeu est expliquée.",
+          "Ne restez pas bloqué : une question difficile vaut souvent autant qu'une facile. Passez et revenez si le temps le permet.",
+          "Demandez ou lisez si les mauvaises réponses sont pénalisées : cela change l'intérêt de répondre au hasard.",
+          "Gardez un rythme constant ; la fatigue arrive vite sur les séries longues."
+        ]
+      },
+      {
+        "title": "Un plan d'entraînement en deux semaines",
+        "bullets": [
+          "Jours 1 à 3 : une famille par jour, sans chrono, pour comprendre les règles et les pièges.",
+          "Jours 4 à 10 : 20 minutes par jour en mélangeant les familles, avec chronomètre.",
+          "Jours 11 à 14 : séries complètes en conditions réelles, puis analyse des erreurs."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "/tests-psychotechniques/en-ligne",
+        "text": "Tests psychotechniques en ligne, corrigés"
+      },
+      {
+        "href": "/tests-psychotechniques/en-ligne/matrices-de-raven",
+        "text": "S'entraîner : matrices de Raven"
+      },
+      {
+        "href": "/tests-psychotechniques/en-ligne/dominos",
+        "text": "S'entraîner : test des dominos"
+      },
+      {
+        "href": "/tests-psychotechniques/en-ligne/cubes-aptitude-spatiale",
+        "text": "S'entraîner : cubes et patrons"
+      },
+      {
+        "href": "/tests-psychotechniques/en-ligne/logique-mecanique",
+        "text": "S'entraîner : logique mécanique"
+      },
+      {
+        "href": "/tests-psychotechniques/en-ligne/test-de-barrage",
+        "text": "S'entraîner : attention et barrage"
+      },
+      {
+        "href": "/tests-psychotechniques/en-ligne/suites-numeriques",
+        "text": "S'entraîner : suites logiques"
+      }
+    ],
+    "ar": {
+      "title": "الاختبارات النفسية التقنية في المباريات: 6 أنواع من التمارين والطريقة",
+      "description": "المصفوفات، الدومينو، المكعبات، المنطق الميكانيكي، الانتباه والمتتاليات: ماذا يقيس كل نوع، وكيف تحله، وبرنامج تدريب بالتوقيت.",
+      "sections": [
+        {
+          "title": "ماذا تقيس هذه الاختبارات؟",
+          "paragraphs": [
+            "لا تقيس الاختبارات النفسية التقنية المعارف بل القدرات: الاستدلال المنطقي، التصور في الفضاء، التركيز والسرعة. بعض المباريات تنص عليها، ويحدد ذلك القرار أو الاستدعاء. وهذه القدرات تتحسن بوضوح مع التدريب، لأنك تتعلم التعرف على أنواع التمارين وتدبير الوقت."
+          ]
+        },
+        {
+          "title": "الأنواع الستة وطريقة كل نوع",
+          "bullets": [
+            "المصفوفات: اقرأ الشبكة سطرا سطرا ثم عمودا عمودا، وابحث عما يتغير (العدد، الدوران، الموقع)، وصغ القاعدة قبل النظر في الأجوبة.",
+            "الدومينو: اكتب متتالية الجزء العلوي ومتتالية الجزء السفلي كلا على حدة، وتذكر أن القيم من 0 إلى 6 ثم تعود.",
+            "المكعبات والتصاميم: حدد الوجهين المتقابلين (لا يظهران معا أبدا)، ثم تحقق من اتجاه الرسم بالنسبة لجيرانه.",
+            "المنطق الميكانيكي: عجلتان مسننتان متلامستان تدوران في اتجاهين متعاكسين، والرافعة تحتاج قوة أقل كلما ضغطت بعيدا عن نقطة الارتكاز.",
+            "الانتباه والشطب: تقدم سطرا سطرا في نفس الاتجاه وبإيقاع منتظم، فالأخطاء والسهو يكلفان نقطا.",
+            "المتتاليات: احسب الفروق ثم فروق الفروق، وجرب الضرب والمتتاليات المتناوبة، وحوّل الحروف إلى رتبها في الأبجدية."
+          ]
+        },
+        {
+          "title": "تدبير الوقت وبرنامج أسبوعين",
+          "bullets": [
+            "اقرأ التعليمة والمثال إلى النهاية.",
+            "لا تبق عالقا: انتقل إلى السؤال الموالي وارجع إن سمح الوقت.",
+            "تأكد هل الجواب الخاطئ يخصم نقطا قبل أن تجيب عشوائيا.",
+            "الأيام 1 إلى 3: نوع واحد كل يوم دون توقيت. الأيام 4 إلى 10: 20 دقيقة يوميا بالتوقيت. الأيام 11 إلى 14: سلاسل كاملة في ظروف حقيقية."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/tests-psychotechniques/en-ligne",
+          "text": "اختبارات نفسية تقنية مصححة"
+        },
+        {
+          "href": "/tests-psychotechniques",
+          "text": "الاختبارات النفسية التقنية حسب المؤسسة"
+        },
+        {
+          "href": "/guides/planning-revision-concours-4-semaines",
+          "text": "دليل: التحضير في 4 أسابيع"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "apres-concours-resultats-liste-attente",
+    "title": "Après le concours : listes, résultats, liste d'attente et prise de fonction",
+    "description": "Les listes publiées après le dépôt, la différence entre liste principale et liste d'attente, le dossier administratif à préparer, la nomination comme stagiaire et les réflexes pour ne rater aucune étape.",
+    "updatedAt": "2026-12-02",
+    "sections": [
+      {
+        "title": "Les listes, une étape après l'autre",
+        "paragraphs": [
+          "Après la date limite, l'administration publie plusieurs listes successives. Leur nombre dépend du concours, mais l'ordre habituel est le suivant : la liste des candidats admis à passer l'écrit (parfois après une présélection), la liste des admissibles à l'oral ou à l'épreuve pratique, puis les résultats définitifs avec, le plus souvent, une liste d'attente.",
+          "Ces listes sont publiées sur le portail de l'emploi public et sur le site de l'administration. Dans la plupart des arrêtés, cette publication vaut convocation : vous ne recevrez pas forcément de courrier ni de SMS. Après avoir déposé votre dossier, prenez l'habitude de vérifier les publications plusieurs fois par semaine."
+        ]
+      },
+      {
+        "title": "Votre nom n'apparaît pas : que faire ?",
+        "paragraphs": [
+          "Vérifiez d'abord que vous consultez la bonne liste : même concours, même spécialité, même centre d'examen. Les listes sont souvent classées par numéro de candidature ou par CIN, pas par ordre alphabétique : cherchez avec votre numéro.",
+          "Si vous pensez qu'il s'agit d'une erreur (dossier complet et conforme), contactez rapidement l'administration organisatrice, par écrit, en joignant la preuve de dépôt. Gardez une copie de votre échange. Les délais sont courts entre deux étapes : n'attendez pas."
+        ]
+      },
+      {
+        "title": "Liste principale et liste d'attente",
+        "paragraphs": [
+          "La liste principale contient autant de candidats que de postes ouverts, classés selon leur note finale. La liste d'attente classe les candidats suivants : ils peuvent être appelés si un admis renonce, ne fournit pas son dossier ou ne rejoint pas son poste.",
+          "Être sur liste d'attente n'est donc pas un échec : selon le nombre de désistements, plusieurs candidats sont parfois appelés. Les conditions d'appel et la durée de validité de la liste dépendent de la réglementation et du texte du concours : lisez-les, et laissez des coordonnées à jour."
+        ]
+      },
+      {
+        "title": "Le dossier administratif après l'admission",
+        "paragraphs": [
+          "Une fois admis, vous devez constituer un dossier de recrutement, dans un délai fixé par l'administration. Les pièces varient, mais on retrouve souvent : copies certifiées des diplômes, copie de la carte nationale, extrait d'acte de naissance, fiche anthropométrique ou extrait de casier judiciaire, certificats médicaux d'aptitude, photos, et le relevé d'identité bancaire pour le salaire.",
+          "Certaines de ces pièces prennent du temps à obtenir. Dès la publication de l'admissibilité à l'oral, vous pouvez commencer à les rassembler pour ne pas être pris de court."
+        ]
+      },
+      {
+        "title": "Nomination, stage et titularisation",
+        "paragraphs": [
+          "Le candidat recruté est en principe nommé d'abord en qualité de stagiaire. La durée et les modalités du stage sont fixées par le statut général et le statut particulier du corps ; à l'issue du stage, si la manière de servir est jugée satisfaisante, le fonctionnaire est titularisé dans son grade.",
+          "L'affectation est indiquée par l'administration selon ses besoins et, parfois, selon le classement des candidats. Si vous êtes admis à plusieurs concours, vous devrez choisir : informez par écrit les administrations auxquelles vous renoncez, cela permet d'appeler les candidats suivants."
+        ]
+      },
+      {
+        "title": "Les réflexes à garder",
+        "bullets": [
+          "Conserver l'arrêté, la preuve de dépôt et toutes les convocations jusqu'à la nomination.",
+          "Surveiller les listes régulièrement : la publication vaut souvent convocation.",
+          "Chercher son nom par numéro de candidature ou CIN, dans la bonne spécialité.",
+          "Préparer les pièces du dossier de recrutement à l'avance.",
+          "Garder téléphone et adresse e-mail à jour auprès de l'administration.",
+          "Renoncer par écrit si l'on choisit un autre concours."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "/concours",
+        "text": "Suivre les concours et leurs listes sur KounKour"
+      },
+      {
+        "href": "/guides/deroulement-concours-fonction-publique-maroc",
+        "text": "Guide : comment se déroule un concours"
+      },
+      {
+        "href": "/guides/reussir-ecrit-oral-concours-maroc",
+        "text": "Guide : réussir l'écrit et l'oral"
+      }
+    ],
+    "ar": {
+      "title": "بعد المباراة: اللوائح، النتائج، لائحة الانتظار وتسلم العمل",
+      "description": "اللوائح المنشورة بعد الإيداع، الفرق بين اللائحة الرئيسية ولائحة الانتظار، الملف الإداري، التعيين بصفة متدرب، والعادات التي تجنبك تفويت أي مرحلة.",
+      "sections": [
+        {
+          "title": "اللوائح مرحلة بعد مرحلة",
+          "paragraphs": [
+            "بعد آخر أجل تنشر الإدارة لوائح متتالية: المقبولون لاجتياز الكتابي (أحيانا بعد انتقاء أولي)، ثم المقبولون لاجتياز الشفوي أو الاختبار التطبيقي، ثم النتائج النهائية مع لائحة انتظار في الغالب. تنشر هذه اللوائح على بوابة التشغيل العمومي وموقع الإدارة، وفي أغلب القرارات يعتبر النشر بمثابة استدعاء، فتابعها بانتظام."
+          ]
+        },
+        {
+          "title": "لم تجد اسمك؟",
+          "paragraphs": [
+            "تأكد أنك تطلع على اللائحة الصحيحة: نفس المباراة والتخصص ومركز الامتحان، وابحث برقم الترشيح أو رقم البطاقة الوطنية. وإذا كان ملفك كاملا ومطابقا، فاتصل كتابة بالإدارة بسرعة مع إثبات الإيداع."
+          ]
+        },
+        {
+          "title": "اللائحة الرئيسية ولائحة الانتظار",
+          "paragraphs": [
+            "تضم اللائحة الرئيسية عددا من المترشحين يساوي عدد المناصب حسب الترتيب، وتضم لائحة الانتظار من يليهم، ويمكن المناداة عليهم إذا تخلى أحد الناجحين. شروط المناداة ومدة صلاحية اللائحة يحددها التنظيم ونص المباراة."
+          ]
+        },
+        {
+          "title": "الملف الإداري والتعيين",
+          "bullets": [
+            "بعد النجاح يطلب ملف توظيف داخل أجل محدد: نسخ مصادق عليها من الشهادات، نسخة البطاقة الوطنية، عقد الازدياد، البطاقة الأنثروبومترية أو السجل العدلي، شهادات طبية، صور، ورقم الحساب البنكي، حسب ما تطلبه الإدارة.",
+            "يعين المترشح عادة بصفة متدرب، وتحدد مدة التدريب وشروطه بالنظام الأساسي، ثم يرسم في درجته إذا كانت طريقة عمله مرضية.",
+            "إذا نجحت في أكثر من مباراة، أخبر كتابة الإدارات التي تتخلى عنها ليتم استدعاء من يليك."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/concours",
+          "text": "تتبع المباريات ولوائحها على كونكور"
+        },
+        {
+          "href": "/guides/deroulement-concours-fonction-publique-maroc",
+          "text": "دليل: كيف تمر مباراة التوظيف"
+        },
+        {
+          "href": "/guides/reussir-ecrit-oral-concours-maroc",
+          "text": "دليل: كيف تنجح في الكتابي والشفوي"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "culture-generale-concours-maroc-themes",
+    "title": "Culture générale pour les concours au Maroc : les thèmes à réviser",
+    "description": "Constitution de 2011, Parlement et gouvernement, régionalisation avancée, textes clés de l'administration, grands chantiers du pays : les thèmes qui reviennent dans les QCM et les sujets généraux, et comment les réviser.",
+    "updatedAt": "2026-12-02",
+    "sections": [
+      {
+        "title": "Pourquoi la culture générale compte autant",
+        "paragraphs": [
+          "De nombreux concours de la fonction publique comportent une épreuve de culture générale ou un « sujet général », et les QCM mélangent souvent questions de spécialité et questions sur les institutions et l'administration. Le jury vérifie que le futur fonctionnaire connaît le cadre dans lequel il va travailler.",
+          "Inutile de tout savoir : les mêmes thèmes reviennent d'un concours à l'autre. Une fiche d'une page par thème, complétée par des QCM réguliers, suffit à couvrir l'essentiel. Révisez toujours à partir de sources officielles."
+        ]
+      },
+      {
+        "title": "1. La Constitution de 2011 et les institutions",
+        "bullets": [
+          "La Constitution actuelle a été adoptée par référendum le 1er juillet 2011.",
+          "Le Parlement compte deux chambres : la Chambre des représentants et la Chambre des conseillers.",
+          "Le Roi nomme le Chef du gouvernement au sein du parti politique arrivé en tête des élections des membres de la Chambre des représentants (article 47).",
+          "La Cour constitutionnelle contrôle la conformité des lois à la Constitution ; la Cour des comptes contrôle les finances publiques.",
+          "Des instances de protection des droits et de bonne gouvernance sont prévues par la Constitution, comme le Conseil national des droits de l'Homme, le Médiateur, la HACA, le Conseil de la concurrence ou l'Instance nationale de la probité, de la prévention et de la lutte contre la corruption."
+        ]
+      },
+      {
+        "title": "2. La régionalisation avancée et les collectivités territoriales",
+        "paragraphs": [
+          "Depuis 2015, le Maroc compte 12 régions. Les collectivités territoriales (régions, préfectures et provinces, communes) sont régies par trois lois organiques de 2015 : la loi organique n° 111-14 relative aux régions, la loi organique n° 112-14 relative aux préfectures et provinces et la loi organique n° 113-14 relative aux communes.",
+          "Ces textes sont incontournables pour tous les concours des communes, provinces et régions : compétences propres, partagées et transférées, organes élus, rôle des walis et gouverneurs. La Charte nationale de la déconcentration administrative (décret n° 2-17-618 de 2018) complète ce cadre côté services de l'État."
+        ]
+      },
+      {
+        "title": "3. Les textes clés de l'administration",
+        "bullets": [
+          "Le statut général de la fonction publique (dahir n° 1-58-008 du 24 février 1958) : droits et obligations du fonctionnaire.",
+          "La loi n° 55-19 relative à la simplification des procédures et des formalités administratives.",
+          "La loi n° 54-19 portant Charte des services publics.",
+          "La loi n° 31-13 relative au droit d'accès à l'information.",
+          "La loi n° 09-08 relative à la protection des personnes physiques à l'égard du traitement des données à caractère personnel (contrôle par la CNDP)."
+        ]
+      },
+      {
+        "title": "4. Les grands chantiers du pays",
+        "bullets": [
+          "Le Nouveau modèle de développement, dont le rapport a été présenté en 2021.",
+          "La généralisation de la protection sociale, encadrée par la loi-cadre n° 09-21.",
+          "L'Initiative nationale pour le développement humain (INDH), lancée en 2005.",
+          "La stratégie agricole Génération Green 2020-2030.",
+          "L'organisation conjointe de la Coupe du monde de football 2030 avec l'Espagne et le Portugal."
+        ]
+      },
+      {
+        "title": "5. L'actualité de votre futur employeur",
+        "paragraphs": [
+          "Au-delà des grands thèmes, le jury apprécie qu'un candidat connaisse l'administration qui recrute : ses missions, ses établissements, ses projets récents. Avant l'écrit et surtout avant l'oral, lisez la présentation et les actualités sur le site officiel de l'administration, ainsi que les textes qui la régissent (souvent cités dans le préambule de l'arrêté du concours)."
+        ]
+      },
+      {
+        "title": "Comment réviser efficacement",
+        "bullets": [
+          "Une fiche d'une page par thème, avec les dates, les numéros de textes et les idées clés.",
+          "Des QCM chaque jour pour mémoriser par l'essai plutôt que par la relecture.",
+          "Des sources fiables : portail national (maroc.ma), Secrétariat général du gouvernement (sgg.gov.ma), sites des ministères, agence MAP.",
+          "Pour le sujet général : s'entraîner à construire un plan en deux ou trois parties avec des exemples marocains précis."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "/preparation",
+        "text": "QCM corrigés de culture générale et de spécialité"
+      },
+      {
+        "href": "/guides/planning-revision-concours-4-semaines",
+        "text": "Guide : préparer un concours en 4 semaines"
+      },
+      {
+        "href": "/guides/reussir-ecrit-oral-concours-maroc",
+        "text": "Guide : réussir l'écrit et l'oral"
+      }
+    ],
+    "ar": {
+      "title": "الثقافة العامة لمباريات المغرب: المحاور التي يجب مراجعتها",
+      "description": "دستور 2011، البرلمان والحكومة، الجهوية المتقدمة، النصوص الأساسية للإدارة، والأوراش الكبرى: المحاور التي تتكرر في الأسئلة والمواضيع العامة، وكيف تراجعها.",
+      "sections": [
+        {
+          "title": "لماذا الثقافة العامة مهمة؟",
+          "paragraphs": [
+            "كثير من مباريات الوظيفة العمومية تتضمن موضوعا عاما أو أسئلة حول المؤسسات والإدارة، لأن اللجنة تريد التأكد من أن الموظف المقبل يعرف الإطار الذي سيعمل فيه. المحاور نفسها تتكرر، وتكفي بطاقة من صفحة لكل محور مع أسئلة يومية، انطلاقا من مصادر رسمية."
+          ]
+        },
+        {
+          "title": "الدستور والمؤسسات",
+          "bullets": [
+            "اعتمد الدستور الحالي بالاستفتاء في فاتح يوليوز 2011.",
+            "يتكون البرلمان من مجلس النواب ومجلس المستشارين.",
+            "يعين الملك رئيس الحكومة من الحزب السياسي الذي تصدر انتخابات أعضاء مجلس النواب (الفصل 47).",
+            "المحكمة الدستورية تراقب دستورية القوانين، والمجلس الأعلى للحسابات يراقب المالية العمومية.",
+            "هيئات حماية الحقوق والحكامة الجيدة: المجلس الوطني لحقوق الإنسان، الوسيط، الهيئة العليا للاتصال السمعي البصري، مجلس المنافسة، الهيئة الوطنية للنزاهة والوقاية من الرشوة ومحاربتها."
+          ]
+        },
+        {
+          "title": "الجهوية المتقدمة والنصوص الأساسية",
+          "bullets": [
+            "منذ 2015 يضم المغرب 12 جهة، وتؤطر الجماعات الترابية القوانين التنظيمية 111.14 (الجهات) و112.14 (العمالات والأقاليم) و113.14 (الجماعات).",
+            "الميثاق الوطني للاتمركز الإداري (المرسوم رقم 2.17.618 لسنة 2018).",
+            "النظام الأساسي العام للوظيفة العمومية (ظهير 24 فبراير 1958).",
+            "القانون 55.19 المتعلق بتبسيط المساطر والإجراءات الإدارية، والقانون 54.19 بمثابة ميثاق المرافق العمومية.",
+            "القانون 31.13 المتعلق بالحق في الحصول على المعلومات، والقانون 09.08 المتعلق بحماية المعطيات الشخصية."
+          ]
+        },
+        {
+          "title": "الأوراش الكبرى وطريقة المراجعة",
+          "bullets": [
+            "النموذج التنموي الجديد (تقرير 2021)، وتعميم الحماية الاجتماعية (القانون الإطار 09.21)، والمبادرة الوطنية للتنمية البشرية (2005)، واستراتيجية الجيل الأخضر 2020-2030، وتنظيم كأس العالم 2030 مع إسبانيا والبرتغال.",
+            "تعرّف على الإدارة التي توظف: مهامها ومشاريعها من موقعها الرسمي.",
+            "مصادر موثوقة: البوابة الوطنية، الأمانة العامة للحكومة، مواقع الوزارات، وكالة المغرب العربي للأنباء."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/preparation",
+          "text": "أسئلة مصححة في الثقافة العامة والتخصص"
+        },
+        {
+          "href": "/guides/planning-revision-concours-4-semaines",
+          "text": "دليل: التحضير في 4 أسابيع"
+        },
+        {
+          "href": "/guides/reussir-ecrit-oral-concours-maroc",
+          "text": "دليل: كيف تنجح في الكتابي والشفوي"
+        }
+      ]
+    }
+  },
 ];
 
 export const guideText = (g: Guide, lang: 'fr' | 'ar'): GuideText => (lang === 'ar' ? g.ar : g);
