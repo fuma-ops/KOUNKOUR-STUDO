@@ -139,7 +139,10 @@ export function robotsAllows(robotsTxt: string, path: string): boolean {
 // 5xx / injoignable → interdit (RFC 9309 §2.3.1.4).
 async function checkRobots(origin: string, path: string, addLog: AddLog): Promise<boolean> {
   try {
-    const r = await fetch(`${origin}/robots.txt`, { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(6000) });
+    // emploi-public.ma répond parfois en plus de 6 s (constaté le 07/12/2026 : 0 annonce lue depuis le
+    // 29/11) : 15 s et une seconde tentative avant de conclure qu'il est injoignable.
+    const get = () => fetch(`${origin}/robots.txt`, { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(15000) });
+    const r = await get().catch(() => get());
     if (r.status >= 200 && r.status < 300) {
       const allowed = robotsAllows(await r.text(), path);
       addLog(allowed ? 'info' : 'warn', `robots.txt ${origin} : ${path} ${allowed ? 'autorisé' : 'INTERDIT'}.`);
@@ -160,7 +163,7 @@ async function checkRobots(origin: string, path: string, addLog: AddLog): Promis
 async function fetchPages(urls: string[]): Promise<{ page: number; url: string; html: string; ok: boolean; status: number }[]> {
   return Promise.all(
     urls.map((url, i) =>
-      fetch(url, { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(7000) })
+      fetch(url, { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(15000) })
         .then(async (r) => ({ page: i + 1, url, html: r.ok ? await r.text() : '', ok: r.ok, status: r.status }))
         .catch(() => ({ page: i + 1, url, html: '', ok: false, status: 0 }))
     )
