@@ -137,11 +137,23 @@ export function robotsAllows(robotsTxt: string, path: string): boolean {
 
 // 2xx → règles du fichier ; 4xx → pas de robots.txt = autorisé ;
 // 5xx / injoignable → interdit (RFC 9309 §2.3.1.4).
+
+// ─── Relais (emploi-public.ma bloque les IP cloud depuis le 29/11/2026) ─────────
+// Un ordinateur au Maroc lit les pages (robots.txt respecté) et les envoie en POST
+// { pages: [{ url, html }] } avec ?key= : le radar les traite comme s'il les avait lues.
+let RELAY: Map<string, string> | null = null;
+function webFetch(url: string, init: any): Promise<Response> {
+  if (RELAY) {
+    const html = RELAY.get(url);
+    return Promise.resolve(html != null ? new Response(html, { status: 200 }) : new Response('', { status: 404 }));
+  }
+  return fetch(url, init);
+}
 async function checkRobots(origin: string, path: string, addLog: AddLog): Promise<boolean> {
   try {
     // emploi-public.ma répond parfois en plus de 6 s (constaté le 07/12/2026 : 0 annonce lue depuis le
     // 29/11) : 15 s et une seconde tentative avant de conclure qu'il est injoignable.
-    const get = () => fetch(`${origin}/robots.txt`, { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(15000) });
+    const get = () => webFetch(`${origin}/robots.txt`, { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(15000) });
     const r = await get().catch(() => get());
     if (r.status >= 200 && r.status < 300) {
       const allowed = robotsAllows(await r.text(), path);
@@ -163,7 +175,7 @@ async function checkRobots(origin: string, path: string, addLog: AddLog): Promis
 async function fetchPages(urls: string[]): Promise<{ page: number; url: string; html: string; ok: boolean; status: number }[]> {
   return Promise.all(
     urls.map((url, i) =>
-      fetch(url, { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(15000) })
+      webFetch(url, { headers: BROWSER_HEADERS, signal: AbortSignal.timeout(15000) })
         .then(async (r) => ({ page: i + 1, url, html: r.ok ? await r.text() : '', ok: r.ok, status: r.status }))
         .catch(() => ({ page: i + 1, url, html: '', ok: false, status: 0 }))
     )
@@ -552,6 +564,16 @@ export default async function handler(req: any, res: any) {
       executionTimeMs: Date.now() - startTime,
     });
 
+  RELAY = null;
+  const relayKey = typeof req.query?.key === 'string' && /^[0-9a-f]{64}$/.test(req.query.key);
+  if (req.method === 'POST' && relayKey && sourceKey === 'emploi-public' && Array.isArray(req.body?.pages)) {
+    RELAY = new Map(
+      req.body.pages
+        .filter((x: any) => typeof x?.url === 'string' && typeof x?.html === 'string' && x.url.startsWith('https://www.emploi-public.ma/'))
+        .map((x: any) => [x.url, x.html])
+    );
+    addLog('info', `Mode relais : ${RELAY.size} page(s) reçue(s) d'un poste au Maroc.`);
+  }
   try {
     addLog('info', `Démarrage du crawler KounKour sur ${src.label} ...`);
 
@@ -647,7 +669,7 @@ export default async function handler(req: any, res: any) {
             batch.map(async (item) => {
               try {
                 const targetUrl = item.officialSourceUrl || item.sourceUrl;
-                const resp = await fetch(targetUrl, {
+                const resp = await webFetch(targetUrl, {
                   headers: BROWSER_HEADERS,
                   signal: AbortSignal.timeout(7000),
                 });
@@ -820,5 +842,7 @@ export default async function handler(req: any, res: any) {
   } catch (err: any) {
     addLog('warn', `Erreur crawler : ${err?.message || 'inconnue'}`);
     reply({});
+  } finally {
+    RELAY = null;
   }
 }
