@@ -34,7 +34,7 @@
       "destination": "/api/seo?path=/sitemap.xml"
     },
     {
-      "source": "/:path((?!api/|assets/|images/|icons/|annales/|sw\\.js|manifest\\.webmanifest).*)",
+      "source": "/:path((?!api/|assets/|images/|icons/|annales/|relais/|sw\\.js|manifest\\.webmanifest).*)",
       "destination": "/api/seo?path=/:path"
     }
   ],
