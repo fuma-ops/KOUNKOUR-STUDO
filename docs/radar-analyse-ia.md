@@ -89,10 +89,11 @@ emploi-public.ma refuse les IP cloud depuis le 29/11/2026. En attendant le relai
 (PC au Maroc), `robot.mjs secours` lit alwadifa-maroc.com (source **secondaire**).
 Ces annonces sont publiées en « page seule » (`sha = "page"`), à partir du texte
 de la page uniquement, sans rien inventer :
-- `source_url` = lien officiel cité dans l'annonce (site de dépôt `.gov.ma`, `.ma`
-  de l'organisme, emploi-public) ; à défaut, la page alwadifa, et la note le dit ;
-- `summary_fr` commence par « Source : alwadifa-maroc.com — vérifier l'arrêté
-  officiel » ;
+- `source_url` = page alwadifa (unique par annonce ; `#2`, `#3`… quand une page
+  regroupe plusieurs concours), `code` = `ALW-<id>` ; le lien officiel de dépôt
+  cité dans l'annonce va dans `apply_url` ;
+- `note_dates` = « Source : alwadifa-maroc.com (source secondaire…) — vérifier
+  l'arrêté officiel avant de candidater » (fin du résumé) ;
 - doublon (même organisme + même date limite déjà publié) → `rejete`.
 
 ### Publier (dans une transaction)
