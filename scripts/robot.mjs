@@ -71,6 +71,10 @@ switch (cmd) {
   case 'dreamjob':
     out(await api('GET', '/radar_candidates?select=id,title_original,source_url,deadline_date,analysis_status,analysis&analysis_status=in.(nouveau,erreur,a_verifier)&source_url=like.*dreamjob*'));
     break;
+  case 'secours':
+    // alwadifa-maroc.com : source de secours tant que emploi-public.ma bloque les IP cloud.
+    out(await fetch(`${SITE}/api/radar/scrape-live?source=alwadifa&key=${KEY}`).then((x) => x.json()).then(({ items, logs, ...r }) => ({ ...r, logs: (logs || []).map((l) => l.message) })));
+    break;
   case 'preparer':
     out(await loop('/api/radar/fetch-docs?limit=4'));
     break;

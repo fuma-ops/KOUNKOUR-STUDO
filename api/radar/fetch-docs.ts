@@ -39,7 +39,9 @@ function storedCopy(url: string, bytes: Buffer): string | null {
 const MAX_FILES = 6;
 const MAX_LIMIT = 4;
 const TIME_BUDGET_MS = 40000; // la fonction est limitée à 60 s
-const ALLOWED_HOSTS = /(^|\.)(dreamjob\.ma|emploi-public\.ma|gov\.ma|ac\.ma|ma)$/i;
+const ALLOWED_HOSTS = /(^|\.)(dreamjob\.ma|emploi-public\.ma|alwadifa-maroc\.com|gov\.ma|ac\.ma|ma)$/i;
+// alwadifa-maroc.com : source de secours depuis que emploi-public.ma bloque les IP cloud (17/12/2026).
+const ALWADIFA_HOST = /(^|\.)alwadifa-maroc\.com$/i;
 
 // Politesse envers dreamjob.ma (cahier §13.1 : délai entre requêtes, pas de contournement).
 const DREAMJOB_HOST = /(^|\.)dreamjob\.ma$/i;
@@ -267,7 +269,8 @@ export default async function handler(req: any, res: any) {
       const docs: any[] = [
         { candidate_id: c.id, url: c.source_url, kind: 'page', mime: 'text/plain', size_bytes: text.length, sha256: createHash('sha256').update(text).digest('hex'), text_content: text.slice(0, 60000), fetch_error: null, raw_html: null },
       ];
-      for (const m of media.slice(0, DREAMJOB_HOST.test(host) ? DREAMJOB_MAX_FILES : MAX_FILES)) {
+      // alwadifa : le texte de l'annonce est dans la page ; ses images sont des visuels du site.
+      for (const m of media.slice(0, ALWADIFA_HOST.test(host) ? 0 : DREAMJOB_HOST.test(host) ? DREAMJOB_MAX_FILES : MAX_FILES)) {
         let src = m.url;
         let d = await download(src);
         if ('error' in d && m.fallbackUrl) {

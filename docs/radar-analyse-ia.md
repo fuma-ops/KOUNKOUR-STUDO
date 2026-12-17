@@ -83,6 +83,18 @@ fichier (images et PDF sont lisibles directement).
 - Sinon `analysis_status = 'a_verifier'` avec la raison dans `analysis.raison`.
 - Annonce hors sujet (formation privée, stage, emploi non public) → `rejete`.
 
+### Annonces alwadifa-maroc.com (source de secours, depuis le 17/12/2026)
+
+emploi-public.ma refuse les IP cloud depuis le 29/11/2026. En attendant le relais
+(PC au Maroc), `robot.mjs secours` lit alwadifa-maroc.com (source **secondaire**).
+Ces annonces sont publiées en « page seule » (`sha = "page"`), à partir du texte
+de la page uniquement, sans rien inventer :
+- `source_url` = lien officiel cité dans l'annonce (site de dépôt `.gov.ma`, `.ma`
+  de l'organisme, emploi-public) ; à défaut, la page alwadifa, et la note le dit ;
+- `summary_fr` commence par « Source : alwadifa-maroc.com — vérifier l'arrêté
+  officiel » ;
+- doublon (même organisme + même date limite déjà publié) → `rejete`.
+
 ### Publier (dans une transaction)
 
 1. `administrations` : réutiliser par nom ; sinon créer (`slug`, `name_fr`, `name_ar` si lu).

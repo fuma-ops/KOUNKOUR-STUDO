@@ -524,12 +524,199 @@ function buildDreamjobItem(e: DreamjobEntry, dup: DuplicateRef | null): any {
   };
 }
 
+// ─── alwadifa-maroc.com (source de secours) ──────────────────────────────────
+// Depuis le 29/11/2026, emploi-public.ma refuse les IP des serveurs (cloud). alwadifa-maroc.com
+// reprend les annonces officielles (texte de l'arrêté, lien de dépôt) : source SECONDAIRE,
+// publiée en « page seule » avec renvoi vers le site officiel (choix du propriétaire, 17/12/2026).
+
+const ALWADIFA_SOURCE_ID = '44444444-4444-4444-8444-444444444444';
+const ALWADIFA_ORIGIN = 'https://alwadifa-maroc.com';
+export const ALWADIFA_LIST_URLS = [1, 2, 3].map((p) => `${ALWADIFA_ORIGIN}/offre/public?page=${p}`);
+
+const AR_MONTHS: Record<string, number> = {
+  يناير: 1, فبراير: 2, مارس: 3, أبريل: 4, ابريل: 4, إبريل: 4, ماي: 5, مايو: 5, يونيو: 6, يونيه: 6,
+  يوليوز: 7, يوليو: 7, غشت: 8, أغسطس: 8, شتنبر: 9, سبتمبر: 9, أكتوبر: 10, اكتوبر: 10,
+  نونبر: 11, نوفمبر: 11, دجنبر: 12, ديسمبر: 12,
+};
+const AR_DIGITS = /[٠-٩]/g;
+const arToLatinDigits = (s: string) => s.replace(AR_DIGITS, (d) => String(d.charCodeAt(0) - 0x0660));
+
+// « 13 يناير 2027 » → 2027-01-13 (null si la date n'est pas sûre).
+export function parseArDateISO(text: string): string | null {
+  const m = arToLatinDigits(text).match(/(\d{1,2}|فاتح)\s+([\u0600-\u06FF]+)\s+(\d{4})/);
+  if (!m) return null;
+  const day = m[1] === 'فاتح' ? 1 : parseInt(m[1], 10);
+  const month = AR_MONTHS[m[2]];
+  if (!month || day < 1 || day > 31) return null;
+  return `${m[3]}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+}
+
+// Date limite annoncée dans le titre (« آخر أجل للترشيح هو 13 يناير 2027 »). Quand le titre
+// regroupe plusieurs dates (« 17، 19 و26 دجنبر 2026 »), on garde la plus tardive : l'annonce
+// reste ouverte jusque-là ; la date exacte de chaque concours est relue sur la page.
+export function alwadifaDeadline(title: string, today = todayMa()): { text: string; iso: string | null } {
+  const t = arToLatinDigits(title);
+  const i = t.search(/آخر\s+أجل/);
+  if (i < 0) return { text: '', iso: null };
+  const tail = t.slice(i);
+  // Année parfois absente (titre coupé) : « 25 دجنبر » → prochaine occurrence de ce mois.
+  const m = tail.match(/((?:\d{1,2}|فاتح)(?:\s*[،,و]\s*\d{1,2})*\s+([\u0600-\u06FF]+)(?:\s+(\d{4}))?)/);
+  if (!m || !AR_MONTHS[m[2]]) return { text: '', iso: null };
+  const days = m[1].match(/\d{1,2}(?=\s*[،,و\s])/g) || [];
+  const day = days.length ? days[days.length - 1] : '1';
+  let year = m[3];
+  if (!year) {
+    const [ty, tm] = today.split('-').map(Number);
+    year = String(AR_MONTHS[m[2]] >= tm - 1 ? ty : ty + 1);
+  }
+  const iso = parseArDateISO(`${day} ${m[2]} ${year}`);
+  // Date très ancienne pour une annonce récente : coquille du site → date inconnue (relue sur la page).
+  if (iso && iso < shiftIso(today, -60)) return { text: m[1].trim(), iso: null };
+  return { text: m[1].trim(), iso };
+}
+const shiftIso = (day: string, n: number) => {
+  const d = new Date(`${day}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+};
+
+export interface AlwadifaEntry {
+  id: string;
+  title: string;
+  url: string;
+  imageUrl?: string;
+}
+
+// Pure et testable : annonces d'une page liste (/offre/public?page=N), cartes « content-card ».
+export function parseAlwadifaList(html: string): AlwadifaEntry[] {
+  const $ = cheerio.load(html);
+  const seen = new Set<string>();
+  const out: AlwadifaEntry[] = [];
+  $('article.content-card, #contentList article').each((_i, art) => {
+    const a = $(art).find('a[href*="/offre/show/id/"]').filter((_j, el) => $(el).text().trim().length > 15).first();
+    const href = a.attr('href') || '';
+    const id = href.match(/\/offre\/show\/id\/(\d+)/)?.[1];
+    if (!id || seen.has(id)) return;
+    const title = a.text().replace(/\s+/g, ' ').trim();
+    if (title.length < 15) return;
+    seen.add(id);
+    const raw = $(art).find('img').first().attr('src') || '';
+    const imageUrl = raw ? new URL(raw, ALWADIFA_ORIGIN).toString() : undefined;
+    out.push({ id, title, url: `${ALWADIFA_ORIGIN}/offre/show/id/${id}`, imageUrl });
+  });
+  return out;
+}
+
+// Ouvertures de concours seulement : pas de résultats, listes, convocations, oraux, reports.
+export function isAlwadifaOpening(title: string): boolean {
+  if (!/آخر\s+أجل/.test(title)) return false;
+  return !/نتائج|لوائح|لائحة|مرشحي|المدعوين|استدعاء|مواعد|شفوي|بطاقة توصيف|تأجيل|إلغاء|الغاء|تعديل/.test(title);
+}
+
+export function extractAlwadifaAdmin(title: string): string | null {
+  const m = title.match(/^([^:]{3,90}):/);
+  return m ? m[1].trim() : null;
+}
+
+export function extractAlwadifaPosts(title: string): number | null {
+  const t = arToLatinDigits(title);
+  const m = t.match(/توظيف\s+(\d{1,4})\b/) || t.match(/\b(\d{1,4})\s+(?:منصبا|منصب|مناصب)/);
+  if (!m) return null;
+  const n = parseInt(m[1], 10);
+  return n > 0 && n < 5000 ? n : null;
+}
+
+function buildAlwadifaItem(e: AlwadifaEntry, dup: DuplicateRef | null): any {
+  const admin = extractAlwadifaAdmin(e.title);
+  const postsCount = extractAlwadifaPosts(e.title);
+  const dl = alwadifaDeadline(e.title);
+  const category = detectCategory(admin || '', /جمارك|douan/i.test(e.title));
+  const externalId = `alw-${e.id}`;
+  return {
+    external_id: externalId,
+    id: `scrape-${externalId}`,
+    sourceId: 'src-alwadifa',
+    sourceName: 'alwadifa-maroc.com',
+    sourceUrl: e.url,
+    image: e.imageUrl,
+    title: { fr: e.title, ar: e.title },
+    administration: { name: { fr: admin || 'Administration publique', ar: admin || '' }, category },
+    postsCount: postsCount ?? 1,
+    degreeLevel: '',
+    specialty: { fr: '', ar: '' },
+    region: { fr: '', ar: '' },
+    publicationDate: '',
+    deadlineDate: dl.text,
+    status: 'pending_review',
+    rawSnippet: {
+      fr: 'Découvert via alwadifa-maroc.com (source secondaire) — renvoyer vers le site officiel indiqué dans l’annonce.',
+      ar: 'مصدر ثانوي (alwadifa-maroc.com) — الإحالة على الموقع الرسمي المذكور في الإعلان.',
+    },
+    matchedRules: dup ? ['aggregator:alwadifa', `duplicate:${dup.kind}`] : ['aggregator:alwadifa'],
+    possibleDuplicate: dup,
+    _db: {
+      source_id: ALWADIFA_SOURCE_ID,
+      external_id: externalId,
+      source_url: e.url,
+      title_original: e.title,
+      title_ar: e.title,
+      administration_name: admin,
+      administration_category: category,
+      degree_level: null,
+      specialty: null,
+      region: null,
+      positions: postsCount,
+      deadline_text: dl.text || null,
+      deadline_date: dl.iso,
+      publication_text: null,
+      raw: {
+        scraped_status: statusFromDeadline(dl.iso),
+        is_verified_source: false,
+        discovered_via: 'alwadifa',
+        official_source_required: true,
+        possible_duplicate_of: dup,
+        source: 'vercel-serverless',
+        image: e.imageUrl || null,
+      },
+      status: 'pending_review',
+    },
+  };
+}
+
+// Concours déjà publiés (lecture publique) + file emploi-public (staff) : repérage des doublons.
+async function loadDuplicateRefs(supabase: any, canWrite: boolean): Promise<DuplicateRef[]> {
+  const refs: DuplicateRef[] = [];
+  const { data: published } = await supabase
+    .from('contests')
+    .select('title_fr, title_original, source_org, deadline_date, source_url')
+    .in('status', ['publie', 'mis_a_jour']);
+  for (const c of published || []) {
+    refs.push({ kind: 'publie', title: c.title_fr || c.title_original || '', admin: c.source_org, deadline: c.deadline_date, url: c.source_url });
+  }
+  if (canWrite) {
+    const { data: epCands } = await supabase
+      .from('radar_candidates')
+      .select('title_original, administration_name, deadline_date, source_url')
+      .eq('source_id', EMPLOI_PUBLIC_SOURCE_ID);
+    for (const c of epCands || []) {
+      refs.push({ kind: 'emploi-public', title: c.title_original || '', admin: c.administration_name, deadline: c.deadline_date, url: c.source_url });
+    }
+  }
+  return refs;
+}
+
 // ─── Handler ──────────────────────────────────────────────────────────────────
 
 const SOURCES = {
   'emploi-public': { label: 'emploi-public.ma', origin: 'https://www.emploi-public.ma', robotsPath: '/fr/concours-liste' },
   dreamjob: { label: 'dreamjob.ma', origin: 'https://www.dreamjob.ma', robotsPath: '/emploi-public/' },
+  alwadifa: { label: 'alwadifa-maroc.com', origin: ALWADIFA_ORIGIN, robotsPath: '/offre/public' },
 } as const;
+const SOURCE_IDS: Record<string, string> = {
+  'emploi-public': EMPLOI_PUBLIC_SOURCE_ID,
+  dreamjob: DREAMJOB_SOURCE_ID,
+  alwadifa: ALWADIFA_SOURCE_ID,
+};
 type SourceKey = keyof typeof SOURCES;
 
 export default async function handler(req: any, res: any) {
@@ -747,6 +934,42 @@ export default async function handler(req: any, res: any) {
         }
         addLog('info', `Enrichissement des fiches détail terminé.`);
       }
+    } else if (sourceKey === 'alwadifa') {
+      const pages = await fetchPages(ALWADIFA_LIST_URLS);
+      const today = todayMa();
+      const seen = new Set<string>();
+      const entries: AlwadifaEntry[] = [];
+      let skipped = 0;
+      let closed = 0;
+      for (const pr of pages) {
+        if (!pr.ok || !pr.html) {
+          addLog('warn', `Page ${pr.page} : non reçue${pr.status ? ` (HTTP ${pr.status})` : ''}.`);
+          continue;
+        }
+        const found = parseAlwadifaList(pr.html);
+        addLog(found.length ? 'parser' : 'warn', `[PAGE ${pr.page}] ${found.length} annonces lues.${found.length ? '' : ' Structure non reconnue — à signaler.'}`);
+        for (const e of found) {
+          if (seen.has(e.id)) continue;
+          seen.add(e.id);
+          if (!isAlwadifaOpening(e.title)) {
+            skipped++;
+            continue;
+          }
+          const iso = alwadifaDeadline(e.title).iso;
+          if (iso && iso < today) {
+            closed++;
+            continue;
+          }
+          entries.push(e);
+        }
+      }
+      addLog('info', `${skipped} annonce(s) hors ouverture (résultats, listes, oraux…) et ${closed} déjà clôturée(s) ignorées.`);
+      const refs = await loadDuplicateRefs(supabase, canWrite);
+      items = entries.map((e) =>
+        buildAlwadifaItem(e, findPossibleDuplicate(e.title, extractAlwadifaAdmin(e.title), alwadifaDeadline(e.title).iso, refs))
+      );
+      const dups = items.filter((it) => it.possibleDuplicate).length;
+      if (dups > 0) addLog('info', `${dups} annonce(s) signalée(s) comme doublon possible.`);
     } else {
       const pages = await fetchPages(DREAMJOB_LIST_URLS);
       const seen = new Set<string>();
@@ -826,7 +1049,7 @@ export default async function handler(req: any, res: any) {
     // Journal des passages (tableau de bord : « dernier scan »).
     if (canWrite) {
       await supabase.from('radar_runs').insert({
-        source_id: sourceKey === 'emploi-public' ? EMPLOI_PUBLIC_SOURCE_ID : DREAMJOB_SOURCE_ID,
+        source_id: SOURCE_IDS[sourceKey],
         status: 'success',
         started_at: new Date(startTime).toISOString(),
         finished_at: new Date().toISOString(),
